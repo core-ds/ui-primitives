@@ -17,14 +17,14 @@
         "clean": "rimraf dist tsconfig.tsbuildinfo"
     },
     "dependencies": {
-        "cosmiconfig": "^10.0.1",
+        "cosmiconfig": "catalog:",
         "globby": "catalog:",
-        "micromatch": "^4.0.8",
-        "slash": "^5.1.0",
+        "micromatch": "catalog:",
+        "slash": "catalog:",
         "yargs": "catalog:"
     },
     "devDependencies": {
-        "@types/micromatch": "^4.0.10",
+        "@types/micromatch": "catalog:",
         "@types/yargs": "catalog:",
         "@typescript/native": "catalog:",
         "rimraf": "catalog:",
