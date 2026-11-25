@@ -27,8 +27,10 @@
         "@types/node": "catalog:",
         "@typescript/native": "catalog:",
         "build-cdn": "workspace:*",
+        "lint-filename": "workspace:*",
         "lint-staged": "^17.7.0",
         "lint-svg": "workspace:*",
+        "minify-json": "workspace:*",
         "oxfmt": "^0.82.0",
         "rimraf": "catalog:",
         "simple-git-hooks": "^2.14.0"
