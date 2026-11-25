@@ -204,6 +204,9 @@ catalogs:
     '@types/fs-extra':
       specifier: ^11.0.4
       version: 11.0.4
+    '@types/micromatch':
+      specifier: ^4.0.10
+      version: 4.0.10
     '@types/node':
       specifier: ^26.6.12
       version: 26.6.12
@@ -219,6 +222,9 @@ catalogs:
     '@typescript/native':
       specifier: npm:typescript@^7.0.2
       version: 7.0.2
+    cosmiconfig:
+      specifier: ^10.0.1
+      version: 10.0.1
     execa:
       specifier: ^10.2.1
       version: 10.2.1
@@ -228,6 +234,9 @@ catalogs:
     globby:
       specifier: ^16.2.4
       version: 16.2.4
+    micromatch:
+      specifier: ^4.0.8
+      version: 4.0.8
     react:
       specifier: ^19.3.0
       version: 19.3.1
@@ -237,6 +246,9 @@ catalogs:
     rimraf:
       specifier: ^6.1.3
       version: 6.1.3
+    slash:
+      specifier: ^5.1.0
+      version: 5.1.0
     tslib:
       specifier: ^2.8.1
       version: 2.8.1
@@ -1115,23 +1127,23 @@ importers:
   scripts/lint-filename:
     dependencies:
       cosmiconfig:
-        specifier: ^10.0.1
+        specifier: 'catalog:'
         version: 10.0.1
       globby:
         specifier: 'catalog:'
         version: 16.2.4
       micromatch:
-        specifier: ^4.0.8
+        specifier: 'catalog:'
         version: 4.0.8
       slash:
-        specifier: ^5.1.0
+        specifier: 'catalog:'
         version: 5.1.0
       yargs:
         specifier: 'catalog:'
         version: 18.2.0
     devDependencies:
       '@types/micromatch':
-        specifier: ^4.0.10
+        specifier: 'catalog:'
         version: 4.0.10
       '@types/yargs':
         specifier: 'catalog:'
@@ -1152,7 +1164,7 @@ importers:
         specifier: 'catalog:'
         version: 3.0.1
       cosmiconfig:
-        specifier: ^10.0.1
+        specifier: 'catalog:'
         version: 10.0.1
       domhandler:
         specifier: ^6.0.1
@@ -1164,17 +1176,17 @@ importers:
         specifier: ^12.0.0
         version: 12.0.0
       micromatch:
-        specifier: ^4.0.8
+        specifier: 'catalog:'
         version: 4.0.8
       slash:
-        specifier: ^5.1.0
+        specifier: 'catalog:'
         version: 5.1.0
       yargs:
         specifier: 'catalog:'
         version: 18.2.0
     devDependencies:
       '@types/micromatch':
-        specifier: ^4.0.10
+        specifier: 'catalog:'
         version: 4.0.10
       '@types/yargs':
         specifier: 'catalog:'
