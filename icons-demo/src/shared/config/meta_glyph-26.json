@@ -23219,6 +23219,16 @@
         "cdn": "glyph-26_user-rub-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_user-rub-thinline_20.svg"
     },
+    "UserScanLine24Icon": {
+        "description": "",
+        "web": "UserScanLine24Icon",
+        "webComponent": "import { UserScanLine24Icon } from '@alfalab/icons-glyph-26/UserScanLine24Icon';",
+        "android": "glyph_26_user_scan_line_24",
+        "ios": "glyph26_userScanLine_24",
+        "middle": "glyph-26_user-scan-line_24",
+        "cdn": "glyph-26_user-scan-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_user-scan-line_24.svg"
+    },
     "UserShieldLine20Icon": {
         "description": "",
         "web": "UserShieldLine20Icon",
