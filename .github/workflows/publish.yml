@@ -122,6 +122,7 @@ jobs:
         needs: pack
         if: vars.CDN_SKIP_DEPLOY != 'true'
         runs-on: ubuntu-latest
+        environment: ${{ vars.CDN_DEPLOY_TARGET }}
         steps:
             - name: Configure AWS cli
               run: |
