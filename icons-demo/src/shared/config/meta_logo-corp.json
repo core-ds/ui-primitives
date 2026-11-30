@@ -2959,6 +2959,36 @@
         "cdn": "logo-corp_guaranty-sign-box-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/logo-corp_guaranty-sign-box-thinline_20.svg"
     },
+    "GuardiansAndReportsSignBoxLine20Icon": {
+        "description": "Продукт: Опекуны и отчёты",
+        "web": "GuardiansAndReportsSignBoxLine20Icon",
+        "webComponent": "import { GuardiansAndReportsSignBoxLine20Icon } from '@alfalab/icons-logo-corp/GuardiansAndReportsSignBoxLine20Icon';",
+        "android": "logo_corp_guardians_and_reports_sign_box_line_20",
+        "ios": "logoCorp_guardiansAndReportsSignBoxLine_20",
+        "middle": "logo-corp_guardians-and-reports-sign-box-line_20",
+        "cdn": "logo-corp_guardians-and-reports-sign-box-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/logo-corp_guardians-and-reports-sign-box-line_20.svg"
+    },
+    "GuardiansAndReportsSignBoxLine24Icon": {
+        "description": "Продукт: Опекуны и отчёты",
+        "web": "GuardiansAndReportsSignBoxLine24Icon",
+        "webComponent": "import { GuardiansAndReportsSignBoxLine24Icon } from '@alfalab/icons-logo-corp/GuardiansAndReportsSignBoxLine24Icon';",
+        "android": "logo_corp_guardians_and_reports_sign_box_line_24",
+        "ios": "logoCorp_guardiansAndReportsSignBoxLine_24",
+        "middle": "logo-corp_guardians-and-reports-sign-box-line_24",
+        "cdn": "logo-corp_guardians-and-reports-sign-box-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/logo-corp_guardians-and-reports-sign-box-line_24.svg"
+    },
+    "GuardiansAndReportsSignBoxThinline20Icon": {
+        "description": "Продукт: Опекуны и отчёты",
+        "web": "GuardiansAndReportsSignBoxThinline20Icon",
+        "webComponent": "import { GuardiansAndReportsSignBoxThinline20Icon } from '@alfalab/icons-logo-corp/GuardiansAndReportsSignBoxThinline20Icon';",
+        "android": "logo_corp_guardians_and_reports_sign_box_thinline_20",
+        "ios": "logoCorp_guardiansAndReportsSignBoxThinline_20",
+        "middle": "logo-corp_guardians-and-reports-sign-box-thinline_20",
+        "cdn": "logo-corp_guardians-and-reports-sign-box-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/logo-corp_guardians-and-reports-sign-box-thinline_20.svg"
+    },
     "HedgingOnboardingSignBoxLine20Icon": {
         "description": "Продукт: Форвард",
         "web": "HedgingOnboardingSignBoxLine20Icon",
