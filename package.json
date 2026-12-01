@@ -11,7 +11,8 @@
     "scripts": {
         "bootstrap": "pnpm -r run bootstrap && pnpm rebuild",
         "build": "pnpm -r --sequential run build",
-        "clean": "pnpm -r run clean",
+        "build-cdn-dist": "pnpm build-cdn 'icons/*/*.svg' --ignore icons/android icons/logo-am icons/dev --out cdn-dist/icons",
+        "clean": "rimraf cdn-dist && pnpm -r run clean",
         "codegen": "pnpm -r run codegen && pnpm format",
         "format": "pnpm format-check --log-level silent --write",
         "format-check": "prettier --check \"./**/*.{ts,tsx,js,jsx,mjs,mts,cjs,cts,css,json,yml,yaml,md}\"",
@@ -25,9 +26,11 @@
         "@tsconfig/node24": "catalog:",
         "@types/node": "catalog:",
         "@typescript/native": "catalog:",
+        "build-cdn": "workspace:*",
         "lint-staged": "^17.6.0",
         "lint-svg": "workspace:*",
         "prettier": "^3.9.9",
+        "rimraf": "catalog:",
         "simple-git-hooks": "^2.14.0",
         "sort-package-json": "4.0.0"
     },
