@@ -1,5 +1,15 @@
 # @alfalab/icons-logo-corp
 
+## 1.38.0
+
+### Minor Changes
+
+- [#1266](https://github.com/core-ds/ui-primitives/pull/1266) [`53bf402`](https://github.com/core-ds/ui-primitives/commit/53bf4022133584cfddb25d78a13b0714c0e2379f) Thanks [@core-ds-bot](https://github.com/core-ds-bot)! -
+
+### Patch Changes
+
+- [#1250](https://github.com/core-ds/ui-primitives/pull/1250) [`1728fca`](https://github.com/core-ds/ui-primitives/commit/1728fcad8982e74203bf76e0944f64b9fee33bbd) Thanks [@hextion](https://github.com/hextion)! - Внутренние улучшения, не влияющие на работу
+
 ## 1.37.0
 
 ### Minor Changes

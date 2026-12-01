@@ -1,5 +1,17 @@
 # @alfalab/icons-glyph-26
 
+## 1.40.0
+
+### Minor Changes
+
+- [#1268](https://github.com/core-ds/ui-primitives/pull/1268) [`e81251a`](https://github.com/core-ds/ui-primitives/commit/e81251ad0b6d58ee392a6c0f3895d88939ecc71f) Thanks [@core-ds-bot](https://github.com/core-ds-bot)! -
+
+- [#1267](https://github.com/core-ds/ui-primitives/pull/1267) [`dde1fb2`](https://github.com/core-ds/ui-primitives/commit/dde1fb227f6f615f227b07dc83eadf1fedb78294) Thanks [@core-ds-bot](https://github.com/core-ds-bot)! -
+
+### Patch Changes
+
+- [#1250](https://github.com/core-ds/ui-primitives/pull/1250) [`1728fca`](https://github.com/core-ds/ui-primitives/commit/1728fcad8982e74203bf76e0944f64b9fee33bbd) Thanks [@hextion](https://github.com/hextion)! - Внутренние улучшения, не влияющие на работу
+
 ## 1.39.0
 
 ### Minor Changes
