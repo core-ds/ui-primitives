@@ -1,0 +1,13 @@
+@import '../../../vars.css';
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--gap-s);
+    padding: var(--option-content-padding);
+    color: var(--color-light-graphic-tertiary);
+}
+
+.icon {
+    flex-shrink: 0;
+}

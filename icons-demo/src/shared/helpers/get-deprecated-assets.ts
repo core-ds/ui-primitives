@@ -1,13 +1,12 @@
 import deprecatedIcons from '../config/deprecated-icons.json';
 import deprecatedLogos from '../config/deprecated-logos.json';
 import deprecatedFlags from '../config/deprecated-flags.json';
+import { DeprecatedAsset } from '../../types';
 
-type DeprecatedAssets = Record<string, { readonly replacement: string; readonly date: string }>;
-
-export const getDeprecatedAssets = (): DeprecatedAssets => {
+export const getDeprecatedAssets = (): DeprecatedAsset => {
     return {
-        ...deprecatedIcons,
-        ...deprecatedLogos,
-        ...deprecatedFlags,
+        ...(deprecatedIcons satisfies DeprecatedAsset),
+        ...(deprecatedLogos satisfies DeprecatedAsset),
+        ...(deprecatedFlags satisfies DeprecatedAsset),
     };
 };
