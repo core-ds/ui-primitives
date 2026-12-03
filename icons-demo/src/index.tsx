@@ -1,6 +1,6 @@
 import React from 'react';
 import * as ReactDOM from 'react-dom/client';
-import { Spinner } from '@alfalab/core-components/spinner/modern';
+import { Spinner } from '@alfalab/core-components/spinner';
 
 import './index.css';
 
