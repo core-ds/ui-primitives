@@ -78,9 +78,6 @@
     text-align: center;
     width: 100%;
     color: var(--color-light-graphic-primary);
-}
-
-.icon-wrap:hover {
     cursor: pointer;
 }
 
@@ -146,14 +143,6 @@
 
 #no_replace.option:active {
     background-color: transparent;
-}
-
-.option-content {
-    display: flex;
-    justify-content: space-between;
-    gap: var(--gap-s);
-    padding: var(--option-content-padding);
-    color: var(--color-light-graphic-tertiary);
 }
 
 .option-no-replace {

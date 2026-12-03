@@ -6,7 +6,7 @@ import { Popover } from '@alfalab/core-components/popover';
 import { useClickOutside } from '@alfalab/hooks';
 
 import { COLUMNS_AMOUNT } from '../../const/columns';
-import { IconCardData, IconPackageName, RenderIconParams } from '../../types';
+import { IconCardData, PackName, RenderIconParams } from '../../types';
 import { MetaInfo } from '../../shared/config/types';
 import { getDeprecatedAssets } from '../../shared/helpers';
 import { IconCardOptionsList } from '../option-list';
@@ -16,7 +16,7 @@ import styles from './index.module.css';
 const ALL_DEPRECATED_ICONS = getDeprecatedAssets();
 
 interface Props extends Pick<MetaInfo, 'middle'>, Pick<RenderIconParams, 'Icon'> {
-    packageName: IconPackageName;
+    packageName: PackName;
     dropDownData: IconCardData;
     onOptionClick: (key: string, value: string) => void;
 }

@@ -1,6 +1,4 @@
-import { Asset, IconPackageName } from '../../types';
-
-export const noop = () => {};
+import { Asset, PackName, Intersect } from '../../types';
 
 export const importAllIcons = (requireContext: any, Module: any) =>
     requireContext.keys().forEach((key: string) => {
@@ -9,20 +7,16 @@ export const importAllIcons = (requireContext: any, Module: any) =>
         Module[moduleName] = requireContext(key)[moduleName];
     });
 
-export const getKeys = Object.keys as <T extends object>(obj: T) => Array<keyof T>;
+export const getKeys = Object.keys as <T extends object>(obj: T) => Array<keyof Intersect<T>>;
 
-export const formatPackageName = (packageName: IconPackageName | Asset) => {
-    const name = packageName.toLowerCase();
-    let suffix = '';
-
-    if (packageName === IconPackageName.IOS) {
+export const formatPackageName = (packageName: PackName) => {
+    if (packageName === PackName.IOS) {
         return 'iOS';
     }
+    const name = packageName.toLowerCase();
 
-    return name.charAt(0).toUpperCase() + name.slice(1) + suffix;
+    return name.charAt(0).toUpperCase() + name.slice(1);
 };
-
-export const getKeyParts = (key: string) => key.split('-').slice(1).join('-');
 
 export const getPackageNameAsset = (asset: Asset, ru?: boolean): string => {
     switch (asset) {
@@ -30,7 +24,9 @@ export const getPackageNameAsset = (asset: Asset, ru?: boolean): string => {
             return ru ? 'Логотипы' : 'logo';
         case Asset.FLAG:
             return ru ? 'Флажки' : 'flag';
-        default:
+        case Asset.ICONS:
             return ru ? 'Иконки' : 'glyph';
+        case Asset.LOTTIE:
+            return ru ? 'Лотти' : 'lottie';
     }
 };

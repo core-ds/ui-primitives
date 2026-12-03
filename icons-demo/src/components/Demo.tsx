@@ -4,11 +4,10 @@ import { useVirtualizer } from '@tanstack/react-virtual';
 import copy from 'copy-to-clipboard';
 
 import { SelectDesktopProps } from '@alfalab/core-components/select/desktop';
-import { Toast } from '@alfalab/core-components/toast/modern';
+import { Toast } from '@alfalab/core-components/toast';
 
-import { Asset, CopyType, DeprecatedType, IconPackageName } from '../types';
+import { Asset, CopyType, DeprecatedType, PackName } from '../types';
 import { BackToTopButton } from './scroll-top-button/BackToTopButton';
-import { getPackageNameAsset } from '../shared/utils';
 
 import './Demo.css';
 import { COLUMNS_AMOUNT } from '../const/columns';
@@ -17,18 +16,15 @@ import { buildGrid } from './build-grid';
 import { PackageName } from './package-name';
 import { EmptyResult } from './empty-result';
 import { Header } from './header';
+import { LottieCard } from './lottie-card';
 
 const estimateDesktopSize = () => 192;
-const getDefaultPackage = (asset: Asset) => getPackageNameAsset(asset) as IconPackageName;
 
 const Demo: FC = () => {
-    const [value, setValue] = useState<string>('');
-
-    const [selectedPackages, setSelectedPackages] = useState<IconPackageName[]>([IconPackageName.GLYPH]);
-
+    const [value, setValue] = useState('');
+    const [selectedPackages, setSelectedPackages] = useState<PackName[]>([]);
     const [asset, setAsset] = useState<Asset>(Asset.ICONS);
     const [toastParams, setToastParams] = useState({ open: false, text: '' });
-
     const scrollerRef = useRef<HTMLDivElement>(null);
 
     const query = value.toLowerCase();
@@ -37,7 +33,7 @@ const Demo: FC = () => {
         if (type === DeprecatedType.DEPRECATED && value) {
             setValue(value);
 
-            const replacePackage = value.split('_')[0] as IconPackageName;
+            const replacePackage = value.split('_')[0] as PackName;
 
             setSelectedPackages((prev) => (prev.includes(replacePackage) ? prev : [...prev, replacePackage]));
 
@@ -55,7 +51,7 @@ const Demo: FC = () => {
     const handlePackageChange = useCallback((payload: { checked: boolean; name?: string }) => {
         if (!payload.name) return;
 
-        const packageName = payload.name as IconPackageName;
+        const packageName = payload.name as PackName;
 
         setSelectedPackages((prev) =>
             payload.checked
@@ -69,11 +65,11 @@ const Demo: FC = () => {
     const handleAssetChange = useCallback<NonNullable<SelectDesktopProps['onChange']>>((payload) => {
         const nextAsset = payload.selected?.key as Asset;
 
-        setSelectedPackages([getDefaultPackage(nextAsset)]);
+        setSelectedPackages([]);
         setAsset(nextAsset);
     }, []);
 
-    const grid = useMemo(() => buildGrid({ selectedPackages, query }), [selectedPackages, query]);
+    const grid = useMemo(() => buildGrid({ asset, selectedPackages, query }), [selectedPackages, query]);
 
     const virtualizer = useVirtualizer({
         count: grid.length,
@@ -91,7 +87,7 @@ const Demo: FC = () => {
                     value={value}
                     asset={asset}
                     selectedPackages={selectedPackages}
-                    onSetValue={setValue}
+                    onValueChange={setValue}
                     onAssetChange={handleAssetChange}
                     onPackageChange={handlePackageChange}
                 />
@@ -101,16 +97,17 @@ const Demo: FC = () => {
                         {items.map((virtualRow) => {
                             const row = grid[virtualRow.index];
                             const isTitleRow = row.type === 'title';
-                            const isIconsRow = row.type === 'icons';
+                            const isIconsRow = row.type === 'icon';
                             const isEmptyRow = row.type === 'empty';
+                            const isLottieRow = row.type === 'lottie';
 
                             return (
                                 <div
                                     key={row.key}
                                     className={cn({
                                         ['list-package-name']: isTitleRow,
-                                        ['list-row']: isIconsRow,
-                                        [`list-row-${COLUMNS_AMOUNT}`]: isIconsRow,
+                                        ['list-row']: isIconsRow || isLottieRow,
+                                        [`list-row-${COLUMNS_AMOUNT}`]: isIconsRow || isLottieRow,
                                     })}
                                     data-index={virtualRow.index}
                                     ref={virtualizer.measureElement}
@@ -128,6 +125,8 @@ const Demo: FC = () => {
                                                 onOptionClick={handleOptionItemClick}
                                             />
                                         ))}
+                                    {isLottieRow &&
+                                        row.items.map((item) => <LottieCard key={item.middle} item={item} />)}
                                 </div>
                             );
                         })}

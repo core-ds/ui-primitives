@@ -1,23 +1,24 @@
-import { Asset, IconPackageName } from '../../types';
+import { Asset, PackName } from '../../types';
 
-type Assets = Record<Asset, { value: IconPackageName; label: string }[]>;
+type Assets = Record<Asset, { value: PackName; label: string }[]>;
 
 export const ASSET_TO_PACKAGE_NAME: Assets = {
     icons: [
-        { value: IconPackageName.GLYPH, label: 'Glyph' },
-        { value: IconPackageName.GLYPH_26, label: 'Glyph-26' },
-        { value: IconPackageName.ROCKY, label: 'Rocky' },
-        { value: IconPackageName.IOS, label: 'iOS' },
-        { value: IconPackageName.ANDROID, label: 'Android' },
-        { value: IconPackageName.CORP, label: 'Corp' },
-        { value: IconPackageName.INVEST, label: 'Invest' },
-        { value: IconPackageName.SITE, label: 'Site' },
+        { value: PackName.GLYPH, label: 'Glyph' },
+        { value: PackName.GLYPH_26, label: 'Glyph-26' },
+        { value: PackName.ROCKY, label: 'Rocky' },
+        { value: PackName.IOS, label: 'iOS' },
+        { value: PackName.ANDROID, label: 'Android' },
+        { value: PackName.CORP, label: 'Corp' },
+        { value: PackName.INVEST, label: 'Invest' },
+        { value: PackName.SITE, label: 'Site' },
     ],
     logotype: [
-        { value: IconPackageName.LOGO, label: 'Logo' },
-        { value: IconPackageName.LOGO_AM, label: 'Logo-am' },
-        { value: IconPackageName.LOGOTYPE, label: 'Logotype' },
-        { value: IconPackageName.LOGO_CORP, label: 'Logo-corp' },
+        { value: PackName.LOGO, label: 'Logo' },
+        { value: PackName.LOGO_AM, label: 'Logo-am' },
+        { value: PackName.LOGOTYPE, label: 'Logotype' },
+        { value: PackName.LOGO_CORP, label: 'Logo-corp' },
     ],
-    flag: [],
+    flag: [{ value: PackName.FLAG, label: 'Flag' }],
+    lottie: [{ value: PackName.GLYPH_26, label: 'Glyph-26' }],
 };

@@ -1,0 +1,26 @@
+@import '../../vars.css';
+
+.card {
+    height: var(--card-height);
+    width: var(--card-width);
+    padding: var(--icon-wrapper-padding);
+    border-radius: var(--card-border-radius);
+    background: var(--card-background);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    cursor: pointer;
+}
+
+.lottie {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(2);
+}
+
+.name {
+    margin-top: auto;
+    word-break: break-word;
+}
