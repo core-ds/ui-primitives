@@ -36,7 +36,7 @@
 
 * Форма: `round`.
 * Направление: `left`, `right`, `up`, `down`, `in`, `out`, `asc`, `desc`, `cw`, `ccw`.
-* Вписан в форму: `circle`, `square`, `hexagon`, `rectangle`.
+* Вписан в форму: `circle`, `hexagon`, `rectangle`.
 * Пластика: `curved`, `outline`, `rounded`.
 * Сабглиф: название из [списка сабглифов](#сабглифы).
 * Положение сабглифа: `center`.
