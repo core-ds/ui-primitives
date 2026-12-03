@@ -1,4 +1,4 @@
-import { AnyIcon, IconPackageName } from '../../types';
+import { AnyIcon, PackName } from '../../types';
 import { importAllIcons } from '../utils';
 
 const IconsGlyph: AnyIcon = {};
@@ -30,17 +30,23 @@ importAllIcons(require.context('@alfalab/icons-logo-am', false, /Icon\.js$/), Ic
 importAllIcons(require.context('@alfalab/icons-logo-corp', false, /Icon\.js$/), IconsLogoCorp);
 
 export const ICONS = {
-    [IconPackageName.GLYPH]: IconsGlyph,
-    [IconPackageName.GLYPH_26]: IconsGlyph26,
-    [IconPackageName.ROCKY]: IconsRocky,
-    [IconPackageName.IOS]: IconsIos,
-    [IconPackageName.ANDROID]: IconsAndroid,
-    [IconPackageName.CORP]: IconsCorp,
-    [IconPackageName.LOGOTYPE]: IconsLogotype,
-    [IconPackageName.FLAG]: IconsFlag,
-    [IconPackageName.INVEST]: IconsInvest,
-    [IconPackageName.SITE]: IconsSite,
-    [IconPackageName.LOGO]: IconsLogo,
-    [IconPackageName.LOGO_AM]: IconsLogoAm,
-    [IconPackageName.LOGO_CORP]: IconsLogoCorp,
+    [PackName.GLYPH]: IconsGlyph,
+    [PackName.GLYPH_26]: IconsGlyph26,
+    [PackName.ROCKY]: IconsRocky,
+    [PackName.IOS]: IconsIos,
+    [PackName.ANDROID]: IconsAndroid,
+    [PackName.CORP]: IconsCorp,
+    [PackName.INVEST]: IconsInvest,
+    [PackName.SITE]: IconsSite,
+};
+
+export const LOGOTYPE = {
+    [PackName.LOGO]: IconsLogo,
+    [PackName.LOGO_AM]: IconsLogoAm,
+    [PackName.LOGO_CORP]: IconsLogoCorp,
+    [PackName.LOGOTYPE]: IconsLogotype,
+};
+
+export const FLAG = {
+    [PackName.FLAG]: IconsFlag,
 };

@@ -69,7 +69,7 @@ export function getOptionsList(data: IconCardData) {
     const { middle } = data;
     if (!ALL_DEPRECATED_ICONS.hasOwnProperty(middle)) {
         return generateOptionList(data);
-    } else if (ALL_DEPRECATED_ICONS[middle].replacement) {
+    } else if (ALL_DEPRECATED_ICONS[middle]?.replacement) {
         return getDeprecatedOptionWithReplace(ALL_DEPRECATED_ICONS[middle].replacement);
     } else {
         return DEPRECATED_OPTION_WITHOUT_REPLACE;

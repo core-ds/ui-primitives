@@ -12,21 +12,21 @@ import logotype from './meta_logotype.json';
 import logo_am from './meta_logo-am.json';
 import logo_corp from './meta_logo-corp.json';
 
-import { IconPackageName } from '../../types';
+import { PackName } from '../../types';
 import { MetaInfo } from './types';
 
-export const ICON_META_FILES: Readonly<Record<IconPackageName, Record<string, MetaInfo>>> = {
-    [IconPackageName.GLYPH]: glyph,
-    [IconPackageName.GLYPH_26]: glyph26,
-    [IconPackageName.ROCKY]: rocky,
-    [IconPackageName.IOS]: ios,
-    [IconPackageName.ANDROID]: android,
-    [IconPackageName.CORP]: corp,
-    [IconPackageName.INVEST]: invest,
-    [IconPackageName.SITE]: site,
-    [IconPackageName.FLAG]: flag,
-    [IconPackageName.LOGO]: logo,
-    [IconPackageName.LOGOTYPE]: logotype,
-    [IconPackageName.LOGO_AM]: logo_am,
-    [IconPackageName.LOGO_CORP]: logo_corp,
+export const ICON_META_FILES: Readonly<Record<string, Record<string, MetaInfo>>> = {
+    [PackName.GLYPH]: glyph,
+    [PackName.GLYPH_26]: glyph26,
+    [PackName.ROCKY]: rocky,
+    [PackName.IOS]: ios,
+    [PackName.ANDROID]: android,
+    [PackName.CORP]: corp,
+    [PackName.INVEST]: invest,
+    [PackName.SITE]: site,
+    [PackName.FLAG]: flag,
+    [PackName.LOGO]: logo,
+    [PackName.LOGOTYPE]: logotype,
+    [PackName.LOGO_AM]: logo_am,
+    [PackName.LOGO_CORP]: logo_corp,
 };

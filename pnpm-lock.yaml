@@ -353,7 +353,7 @@ importers:
                 version: 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/hooks':
                 specifier: ^1.13.0
-                version: 1.18.0(react@19.3.1)
+                version: 1.18.1(react@19.3.1)
             '@alfalab/icons-android':
                 specifier: workspace:*
                 version: link:../packages/android/dist
@@ -2628,10 +2628,10 @@ packages:
                 integrity: sha512-FnPw8O/E5UjGUMHxecSaRv0O4JH3tOxumgXpJk1dnYez3mUi6FpeHEdnOw7vbpV/bERffG0WTPUmvvl/1ISGmQ==,
             }
 
-    '@alfalab/hooks@1.18.0':
+    '@alfalab/hooks@1.18.1':
         resolution:
             {
-                integrity: sha512-AxOxmy+vcq94powBXiXrbcmRgDNoL40pph56X+znF3cPVzypsnjNowSouLd1be5QhxQPkmOQxrr+zLDuLxbafA==,
+                integrity: sha512-UBKFHWlsAcNDb452NkcFnM4gljr4SLmRGifsQsdOmKpCxGcvmloAE8ui7zopyCtIGxnHmyOw63xEqe0gSV4GAg==,
             }
         peerDependencies:
             react: '>=16.14.0 || >= 17.0.2 || >= 18.0.0'
@@ -2676,6 +2676,12 @@ packages:
         resolution:
             {
                 integrity: sha512-sdVyf0aDTcr35dJoBadp4v/DjJuT1MLc/5Og/gO+0ocJ0pQqQ646+Omj2EBiqaGDkqZRT+DGE5TOGowjqLLq3g==,
+            }
+
+    '@alfalab/utils@1.22.0':
+        resolution:
+            {
+                integrity: sha512-0AM00ArOst/wtRURvqF0EMYBy8wGDBEJjBRWER1ByZl6VM1BTl2K9aYHMSi9Xwy1324DyewoWEvfX5+ThJLVxA==,
             }
 
     '@babel/code-frame@7.29.7':
@@ -10999,7 +11005,7 @@ snapshots:
         dependencies:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-spinner': 6.0.9-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -11023,7 +11029,7 @@ snapshots:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-with-suffix': 6.0.16-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/data': 1.10.2
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/utils': 1.21.0
             '@maskito/core': 4.0.1
             '@maskito/kit': 4.0.1(@maskito/core@4.0.1)
@@ -11139,7 +11145,7 @@ snapshots:
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-spinner': 6.0.9-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -11173,7 +11179,7 @@ snapshots:
             '@alfalab/core-components-date-input': 6.0.15-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-universal-date-input': 4.0.22-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             date-fns: 4.4.0
             react: 19.3.1
@@ -11207,7 +11213,7 @@ snapshots:
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-typography': 6.0.13-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@juggle/resize-observer': 3.4.0
             classnames: 2.5.1
@@ -11233,7 +11239,7 @@ snapshots:
     '@alfalab/core-components-carousel@1.1.6-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
@@ -11275,7 +11281,7 @@ snapshots:
     '@alfalab/core-components-checkbox@6.3.2-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -11297,7 +11303,7 @@ snapshots:
         dependencies:
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -11337,7 +11343,7 @@ snapshots:
             '@alfalab/core-components-button': 13.2.4-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-link': 7.0.3-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-loader': 5.0.2-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/utils': 1.21.0
             classnames: 2.5.1
@@ -11355,7 +11361,7 @@ snapshots:
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-spinner': 6.0.9-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-typography': 6.0.13-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -11406,7 +11412,7 @@ snapshots:
             '@alfalab/core-components-input': 17.2.2-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-popover': 8.1.4-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             date-fns: 4.4.0
@@ -11426,7 +11432,7 @@ snapshots:
             '@alfalab/core-components-input': 17.2.2-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-popover': 8.1.4-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             date-fns: 4.4.0
@@ -11487,7 +11493,7 @@ snapshots:
             '@alfalab/core-components-icon-view': 5.0.4-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-typography': 6.0.13-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
@@ -11499,7 +11505,7 @@ snapshots:
     '@alfalab/core-components-filter-tag@7.1.3-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
@@ -11530,7 +11536,7 @@ snapshots:
             '@alfalab/core-components-spinner': 6.0.9-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-tooltip': 9.0.22-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-typography': 6.0.13-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             element-closest: 3.0.2
@@ -11590,7 +11596,7 @@ snapshots:
 
     '@alfalab/core-components-icon-view@5.0.4-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -11612,7 +11618,7 @@ snapshots:
             '@alfalab/core-components-select': 19.2.11-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-status-badge': 3.0.2-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@maskito/core': 1.9.0
             classnames: 2.5.1
             lodash: 4.18.1
@@ -11632,7 +11638,7 @@ snapshots:
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-status-badge': 3.0.2-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
@@ -11650,7 +11656,7 @@ snapshots:
             '@alfalab/core-components-select': 19.2.11-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-types': 2.1.0-alfasans
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@maskito/core': 1.9.0
             '@maskito/react': 1.9.0(@maskito/core@1.9.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -11669,7 +11675,7 @@ snapshots:
             '@alfalab/core-components-input-autocomplete': 14.0.29-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-select': 19.2.11-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/utils': 1.21.0
             classnames: 2.5.1
@@ -11685,14 +11691,14 @@ snapshots:
 
     '@alfalab/core-components-keyboard-focusable@6.0.2-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
             tslib: 2.8.1
 
     '@alfalab/core-components-link@7.0.3-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -11729,7 +11735,7 @@ snapshots:
     '@alfalab/core-components-lottie@1.1.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             lottie-web: 5.13.0
             react: 19.3.1
@@ -11787,7 +11793,7 @@ snapshots:
         dependencies:
             '@alfalab/core-components-config': 1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
             tslib: 2.8.1
@@ -11798,7 +11804,7 @@ snapshots:
             '@alfalab/core-components-icon-button': 8.0.12-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-typography': 6.0.13-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
@@ -11994,7 +12000,7 @@ snapshots:
             '@alfalab/core-components-icon-button': 8.0.12-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
@@ -12010,7 +12016,7 @@ snapshots:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-stack': 7.0.1-alfasans(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-stack-context': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@juggle/resize-observer': 3.4.0
             '@popperjs/core': 2.11.8
             '@types/react-transition-group': 4.4.12(@types/react@19.3.0)
@@ -12048,7 +12054,7 @@ snapshots:
         dependencies:
             '@alfalab/core-components-config': 1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
             tslib: 2.8.1
@@ -12058,7 +12064,7 @@ snapshots:
             '@alfalab/core-components-button': 13.2.4-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-typography': 6.0.13-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/utils': 1.21.0
             classnames: 2.5.1
@@ -12083,7 +12089,7 @@ snapshots:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-typography': 6.0.13-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/data': 1.10.2
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -12096,7 +12102,7 @@ snapshots:
         dependencies:
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -12107,7 +12113,7 @@ snapshots:
     '@alfalab/core-components-radio@6.1.2-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -12141,7 +12147,7 @@ snapshots:
     '@alfalab/core-components-segmented-control@3.1.6-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
             '@alfalab/core-components-skeleton': 7.0.5-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@juggle/resize-observer': 3.4.0
             classnames: 2.5.1
             react: 19.3.1
@@ -12158,7 +12164,7 @@ snapshots:
             '@alfalab/core-components-popover': 8.1.4-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-select': 19.2.11-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-tag': 10.3.2-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
@@ -12184,7 +12190,7 @@ snapshots:
             '@alfalab/core-components-scrollbar-private': 0.0.1-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-skeleton': 7.0.5-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             compute-scroll-into-view: 3.1.1
@@ -12204,7 +12210,7 @@ snapshots:
     '@alfalab/core-components-shared@2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
             '@alfalab/core-components-types': 2.1.0-alfasans
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@maskito/core': 1.9.0
             classnames: 2.5.1
             detect-browser: 5.3.0
@@ -12231,7 +12237,7 @@ snapshots:
 
     '@alfalab/core-components-skeleton@7.0.5-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -12281,7 +12287,7 @@ snapshots:
     '@alfalab/core-components-spinner@6.0.9-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
         dependencies:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -12330,7 +12336,7 @@ snapshots:
             '@alfalab/core-components-badge': 7.0.3-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-status-badge': 3.0.2-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -12340,7 +12346,7 @@ snapshots:
         dependencies:
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-skeleton': 7.0.5-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -12396,7 +12402,7 @@ snapshots:
             '@alfalab/core-components-skeleton': 7.0.5-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-tag': 10.3.2-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-types': 2.1.0-alfasans
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@juggle/resize-observer': 3.4.0
             classnames: 2.5.1
@@ -12416,7 +12422,7 @@ snapshots:
             '@alfalab/core-components-indicator': 4.0.2-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             '@alfalab/icons-glyph': 2.293.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
@@ -12440,7 +12446,7 @@ snapshots:
             '@alfalab/core-components-input': 17.2.2-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-mq': 6.0.9-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-shared': 2.3.0-alfasans(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -12485,7 +12491,7 @@ snapshots:
             '@alfalab/core-components-stack': 7.0.1-alfasans(@alfalab/core-components-stack-context@1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-stack-context': 1.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
             '@alfalab/core-components-toast-plate': 9.1.8-alfasans(@alfalab/core-components-config@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-            '@alfalab/hooks': 1.18.0(react@19.3.1)
+            '@alfalab/hooks': 1.18.1(react@19.3.1)
             classnames: 2.5.1
             react: 19.3.1
             react-dom: 19.3.1(react@19.3.1)
@@ -12727,9 +12733,9 @@ snapshots:
 
     '@alfalab/data@1.10.2': {}
 
-    '@alfalab/hooks@1.18.0(react@19.3.1)':
+    '@alfalab/hooks@1.18.1(react@19.3.1)':
         dependencies:
-            '@alfalab/utils': 1.21.0
+            '@alfalab/utils': 1.22.0
             react: 19.3.1
             uuid: 14.0.3
 
@@ -12756,6 +12762,11 @@ snapshots:
             react-use-event-hook: 0.9.6(react@19.3.1)
 
     '@alfalab/utils@1.21.0':
+        dependencies:
+            '@alfalab/data': 1.10.2
+            lodash: 4.18.1
+
+    '@alfalab/utils@1.22.0':
         dependencies:
             '@alfalab/data': 1.10.2
             lodash: 4.18.1

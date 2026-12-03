@@ -6,4 +6,8 @@
     --asset-select-width: 200px;
     --asset-select-margin: 0;
     --bundle-padding-bottom: var(--gap-xs);
+    --card-height: 180px;
+    --card-width: 100%;
+    --card-border-radius: var(--border-radius-12);
+    --card-background: var(--color-light-bg-secondary);
 }
