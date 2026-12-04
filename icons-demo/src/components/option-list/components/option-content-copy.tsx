@@ -2,7 +2,7 @@ import React, { FC } from 'react';
 import { Typography } from '@alfalab/core-components/typography';
 import { CopyLineMIcon } from '@alfalab/icons-glyph/CopyLineMIcon';
 
-import styles from './option-content-copy.module.css';
+import styles from './option-content.module.css';
 
 type Props = {
     text: string;

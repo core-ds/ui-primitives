@@ -11,3 +11,13 @@
 .icon {
     flex-shrink: 0;
 }
+
+.no-replace {
+    text-align: center;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.tertiary {
+    color: var(--color-light-graphic-tertiary);
+}
