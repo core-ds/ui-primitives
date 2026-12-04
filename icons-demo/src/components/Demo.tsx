@@ -6,7 +6,7 @@ import copy from 'copy-to-clipboard';
 import { SelectDesktopProps } from '@alfalab/core-components/select/desktop';
 import { Toast } from '@alfalab/core-components/toast';
 
-import { Asset, CopyType, DeprecatedType, PackName } from '../types';
+import { Asset, CodeType, DeprecatedType, PackName } from '../types';
 import { BackToTopButton } from './scroll-top-button/BackToTopButton';
 
 import './Demo.css';
@@ -44,7 +44,7 @@ const Demo: FC = () => {
 
         setToastParams({
             open: true,
-            text: type === CopyType.WEB_COMPONENT ? 'Код скопирован' : 'Имя скопировано',
+            text: CodeType.includes(type) ? 'Код скопирован' : 'Имя скопировано',
         });
     }, []);
 
@@ -115,10 +115,9 @@ const Demo: FC = () => {
                                     {isTitleRow && <PackageName packageName={row.packageName} />}
                                     {isEmptyRow && <EmptyResult />}
                                     {isIconsRow &&
-                                        row.items.map(({ middle, packageName, Icon, dropDownData }) => (
+                                        row.items.map(({ middle, Icon, dropDownData }) => (
                                             <IconCard
                                                 key={middle}
-                                                packageName={packageName}
                                                 middle={middle}
                                                 Icon={Icon}
                                                 dropDownData={dropDownData}
@@ -126,7 +125,13 @@ const Demo: FC = () => {
                                             />
                                         ))}
                                     {isLottieRow &&
-                                        row.items.map((item) => <LottieCard key={item.middle} item={item} />)}
+                                        row.items.map((item) => (
+                                            <LottieCard
+                                                key={item.middle}
+                                                item={item}
+                                                onSelect={handleOptionItemClick}
+                                            />
+                                        ))}
                                 </div>
                             );
                         })}
