@@ -1,4 +1,4 @@
-import React, { ReactNode, useRef, useState, FC } from 'react';
+import React, { ReactNode, useRef, useState, FC, ComponentProps } from 'react';
 import { Text } from '@alfalab/core-components/typography';
 import { BaseOption, OptionsList, OptionsListProps } from '@alfalab/core-components/select/shared';
 import cn from 'classnames';
@@ -15,16 +15,24 @@ const colorsStyles = {
     inverted: invertedStyles,
 };
 
-export interface CardProps extends Pick<OptionsListProps, 'options'> {
+export interface CardProps
+    extends Pick<OptionsListProps, 'options'>, Pick<ComponentProps<'div'>, 'onMouseEnter' | 'onMouseLeave'> {
     children?: (contentClassName: string | undefined) => ReactNode;
     title?: ReactNode;
-    titleClassName?: string;
     deprecated?: boolean;
     colors?: 'default' | 'inverted';
     onSelect?: (key: string, calue: string) => void;
 }
 
-export const Card: FC<CardProps> = ({ children, title, deprecated, colors = 'default', options, onSelect }) => {
+export const Card: FC<CardProps> = ({
+    children,
+    title,
+    deprecated,
+    colors = 'default',
+    options,
+    onSelect,
+    ...domProps
+}) => {
     const popoverRef = useRef<HTMLDivElement>(null);
     const popoverAnchorRef = useRef<HTMLDivElement>(null);
     const [popoverOpen, setPopoverOpen] = useState(false);
@@ -41,7 +49,12 @@ export const Card: FC<CardProps> = ({ children, title, deprecated, colors = 'def
 
     return (
         <>
-            <div ref={popoverAnchorRef} className={cn(styles.card, colorStyles.card)} onClick={openPopover}>
+            <div
+                {...domProps}
+                ref={popoverAnchorRef}
+                className={cn(styles.card, colorStyles.card)}
+                onClick={openPopover}
+            >
                 {deprecated && (
                     <Text
                         tag="div"
