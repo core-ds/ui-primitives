@@ -29,9 +29,7 @@ export type IconCardData = Omit<MetaInfo, 'description'> & {
     packageName: PackName;
 };
 
-export const CopyType = {
-    WEB_COMPONENT: 'webComponent',
-} as const;
+export const CodeType: string[] = ['webComponent', 'webImport'] as const;
 
 export type AnyIcon = Record<string, React.FC<SVGProps<SVGSVGElement>>>;
 
