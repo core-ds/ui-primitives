@@ -5,9 +5,7 @@ import { OptionContentCopy } from './components/option-content-copy';
 import { OptionContentDeprecated } from './components/option-content-deprecated';
 import { exhaustiveCheck } from '../../shared/utils';
 import { MetaOptions } from '../../shared/config/types';
-import { getDeprecatedAssets } from '../../shared/helpers';
-
-const ALL_DEPRECATED_ICONS = getDeprecatedAssets();
+import { ALL_DEPRECATED_ICONS } from '../../shared/helpers';
 
 const getOption = (key: MetaOptions) => {
     switch (key) {
