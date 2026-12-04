@@ -8,12 +8,10 @@ import { useClickOutside } from '@alfalab/hooks';
 import { COLUMNS_AMOUNT } from '../../const/columns';
 import { IconCardData, PackName, RenderIconParams } from '../../types';
 import { MetaInfo } from '../../shared/config/types';
-import { getDeprecatedAssets } from '../../shared/helpers';
+import { ALL_DEPRECATED_ICONS } from '../../shared/helpers';
 import { IconCardOptionsList } from '../option-list';
 
 import styles from './index.module.css';
-
-const ALL_DEPRECATED_ICONS = getDeprecatedAssets();
 
 interface Props extends Pick<MetaInfo, 'middle'>, Pick<RenderIconParams, 'Icon'> {
     packageName: PackName;

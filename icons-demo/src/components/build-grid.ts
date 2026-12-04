@@ -1,16 +1,13 @@
 import { FC, SVGProps } from 'react';
 
 import { Asset, IconCardData, PackName, LottieItem, Intersect, AnyIcon } from '../types';
-import { getDeprecatedAssets } from '../shared/helpers';
 import { MetaInfo } from '../shared/config/types';
 import { getKeys } from '../shared/utils';
 import { ICON_META_FILES, ICONS } from '../shared/config';
 import { COLUMNS_AMOUNT } from '../const/columns';
 import { lottie } from '../shared/config/lottie';
 import { FLAG, LOGOTYPE } from '../shared/config/icon-packs';
-import { PackageName } from './package-name';
-
-const ALL_DEPRECATED_ASSETS = getDeprecatedAssets();
+import { ALL_DEPRECATED_ICONS } from '../shared/helpers';
 
 type IconGridItem = {
     middle: MetaInfo['middle'];
@@ -142,11 +139,11 @@ export const buildGrid = ({
                     };
                 })
                 .sort((a, b) => {
-                    if (ALL_DEPRECATED_ASSETS[a.middle]) {
+                    if (ALL_DEPRECATED_ICONS[a.middle]) {
                         return 1;
                     }
 
-                    if (ALL_DEPRECATED_ASSETS[b.middle]) {
+                    if (ALL_DEPRECATED_ICONS[b.middle]) {
                         return -1;
                     }
 
