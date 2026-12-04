@@ -17,7 +17,7 @@
         "clean": "rimraf dist tsconfig.tsbuildinfo"
     },
     "dependencies": {
-        "camelcase": "^5.3.1",
+        "camelcase": "catalog:",
         "fs-extra": "catalog:",
         "globby": "catalog:",
         "style-to-js": "^1.1.21",
