@@ -1,6 +1,7 @@
 {
 	"xs": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -8,6 +9,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -17,6 +19,7 @@
 	],
 	"s": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 12,
 			"blur_radius": 16,
@@ -24,6 +27,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -31,6 +35,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -40,6 +45,7 @@
 	],
 	"m": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 20,
 			"blur_radius": 24,
@@ -47,6 +53,7 @@
 			"hex": "#14000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 12,
 			"blur_radius": 16,
@@ -54,6 +61,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -61,6 +69,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -70,6 +79,7 @@
 	],
 	"l": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 24,
 			"blur_radius": 32,
@@ -77,6 +87,7 @@
 			"hex": "#14000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 20,
 			"blur_radius": 24,
@@ -84,6 +95,7 @@
 			"hex": "#14000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 12,
 			"blur_radius": 16,
@@ -91,6 +103,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -98,6 +111,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -107,6 +121,7 @@
 	],
 	"xl": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 32,
 			"blur_radius": 40,
@@ -114,6 +129,7 @@
 			"hex": "#14000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 24,
 			"blur_radius": 32,
@@ -121,6 +137,7 @@
 			"hex": "#14000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 20,
 			"blur_radius": 24,
@@ -128,6 +145,7 @@
 			"hex": "#14000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 12,
 			"blur_radius": 16,
@@ -135,6 +153,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -142,6 +161,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -151,6 +171,7 @@
 	],
 	"xs_hard": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -158,6 +179,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -167,6 +189,7 @@
 	],
 	"s_hard": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 12,
 			"blur_radius": 16,
@@ -174,6 +197,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -181,6 +205,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -190,6 +215,7 @@
 	],
 	"m_hard": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 20,
 			"blur_radius": 24,
@@ -197,6 +223,7 @@
 			"hex": "#33000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 12,
 			"blur_radius": 16,
@@ -204,6 +231,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -211,6 +239,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -220,6 +249,7 @@
 	],
 	"l_hard": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 24,
 			"blur_radius": 32,
@@ -227,6 +257,7 @@
 			"hex": "#33000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 20,
 			"blur_radius": 24,
@@ -234,6 +265,7 @@
 			"hex": "#33000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 12,
 			"blur_radius": 16,
@@ -241,6 +273,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -248,6 +281,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -257,6 +291,7 @@
 	],
 	"xl_hard": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 32,
 			"blur_radius": 40,
@@ -264,6 +299,7 @@
 			"hex": "#33000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 24,
 			"blur_radius": 32,
@@ -271,6 +307,7 @@
 			"hex": "#33000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 20,
 			"blur_radius": 24,
@@ -278,6 +315,7 @@
 			"hex": "#33000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 12,
 			"blur_radius": 16,
@@ -285,6 +323,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 8,
@@ -292,6 +331,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 1,
@@ -301,6 +341,7 @@
 	],
 	"xs_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 4,
@@ -308,6 +349,7 @@
 			"hex": "#05000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -2,
 			"blur_radius": 4,
@@ -317,6 +359,7 @@
 	],
 	"s_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 8,
@@ -324,6 +367,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -4,
 			"blur_radius": 8,
@@ -333,6 +377,7 @@
 	],
 	"m_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 16,
@@ -340,6 +385,7 @@
 			"hex": "#14000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -8,
 			"blur_radius": 16,
@@ -349,6 +395,7 @@
 	],
 	"l_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 24,
@@ -356,6 +403,7 @@
 			"hex": "#1f000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -12,
 			"blur_radius": 24,
@@ -365,6 +413,7 @@
 	],
 	"xl_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 32,
@@ -372,6 +421,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -16,
 			"blur_radius": 32,
@@ -381,6 +431,7 @@
 	],
 	"xs_hard_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 4,
@@ -388,6 +439,7 @@
 			"hex": "#05000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -2,
 			"blur_radius": 4,
@@ -395,6 +447,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -2,
 			"blur_radius": 4,
@@ -404,6 +457,7 @@
 	],
 	"s_hard_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 8,
@@ -411,6 +465,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -4,
 			"blur_radius": 8,
@@ -418,6 +473,7 @@
 			"hex": "#14000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -4,
 			"blur_radius": 8,
@@ -427,6 +483,7 @@
 	],
 	"m_hard_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 16,
@@ -434,6 +491,7 @@
 			"hex": "#14000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -8,
 			"blur_radius": 16,
@@ -441,6 +499,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -8,
 			"blur_radius": 16,
@@ -450,6 +509,7 @@
 	],
 	"l_hard_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 24,
@@ -457,6 +517,7 @@
 			"hex": "#1f000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -12,
 			"blur_radius": 24,
@@ -464,6 +525,7 @@
 			"hex": "#3d000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -12,
 			"blur_radius": 24,
@@ -473,6 +535,7 @@
 	],
 	"xl_hard_up": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 0,
 			"blur_radius": 32,
@@ -480,6 +543,7 @@
 			"hex": "#29000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -16,
 			"blur_radius": 32,
@@ -487,6 +551,7 @@
 			"hex": "#52000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": -16,
 			"blur_radius": 32,
