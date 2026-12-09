@@ -1,5 +1,15 @@
 # ui-primitives
 
+## 36.25.0
+
+### Minor Changes
+
+- [#1271](https://github.com/core-ds/ui-primitives/pull/1271) [`580b521`](https://github.com/core-ds/ui-primitives/commit/580b521c1c9ac0fe1d09ce851937db2806bab973) Thanks [@Oladii](https://github.com/Oladii)! - Добавлено поле `type` для каждого слоя в:
+
+    - `styles/shadows_bluetint.json`
+    - `styles/shadows_superapp.json`
+    - `styles/shadows_indigo.json`
+
 ## 36.24.0
 
 ### Minor Changes
