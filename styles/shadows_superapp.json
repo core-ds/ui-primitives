@@ -1,6 +1,7 @@
 {
 	"default": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 2,
 			"blur_radius": 8,
@@ -9,6 +10,7 @@
 			"hex": "#0a000000"
 		},
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 40,
@@ -19,6 +21,7 @@
 	],
 	"promo": [
 		{
+			"type": "drop",
 			"offset_x": 0,
 			"offset_y": 4,
 			"blur_radius": 16,
