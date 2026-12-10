@@ -21789,6 +21789,66 @@
         "cdn": "glyph-26_t-shirt-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_t-shirt-thinline_20.svg"
     },
+    "TableColumnOffLine24Icon": {
+        "description": "",
+        "web": "TableColumnOffLine24Icon",
+        "webComponent": "import { TableColumnOffLine24Icon } from '@alfalab/icons-glyph-26/TableColumnOffLine24Icon';",
+        "android": "glyph_26_table_column_off_line_24",
+        "ios": "glyph26_tableColumnOffLine_24",
+        "middle": "glyph-26_table-column-off-line_24",
+        "cdn": "glyph-26_table-column-off-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_table-column-off-line_24.svg"
+    },
+    "TableColumnPlusLeftLine24Icon": {
+        "description": "",
+        "web": "TableColumnPlusLeftLine24Icon",
+        "webComponent": "import { TableColumnPlusLeftLine24Icon } from '@alfalab/icons-glyph-26/TableColumnPlusLeftLine24Icon';",
+        "android": "glyph_26_table_column_plus_left_line_24",
+        "ios": "glyph26_tableColumnPlusLeftLine_24",
+        "middle": "glyph-26_table-column-plus-left-line_24",
+        "cdn": "glyph-26_table-column-plus-left-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_table-column-plus-left-line_24.svg"
+    },
+    "TableColumnPlusRightLine24Icon": {
+        "description": "",
+        "web": "TableColumnPlusRightLine24Icon",
+        "webComponent": "import { TableColumnPlusRightLine24Icon } from '@alfalab/icons-glyph-26/TableColumnPlusRightLine24Icon';",
+        "android": "glyph_26_table_column_plus_right_line_24",
+        "ios": "glyph26_tableColumnPlusRightLine_24",
+        "middle": "glyph-26_table-column-plus-right-line_24",
+        "cdn": "glyph-26_table-column-plus-right-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_table-column-plus-right-line_24.svg"
+    },
+    "TableRowOffLine24Icon": {
+        "description": "",
+        "web": "TableRowOffLine24Icon",
+        "webComponent": "import { TableRowOffLine24Icon } from '@alfalab/icons-glyph-26/TableRowOffLine24Icon';",
+        "android": "glyph_26_table_row_off_line_24",
+        "ios": "glyph26_tableRowOffLine_24",
+        "middle": "glyph-26_table-row-off-line_24",
+        "cdn": "glyph-26_table-row-off-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_table-row-off-line_24.svg"
+    },
+    "TableRowPlusDownLine24Icon": {
+        "description": "",
+        "web": "TableRowPlusDownLine24Icon",
+        "webComponent": "import { TableRowPlusDownLine24Icon } from '@alfalab/icons-glyph-26/TableRowPlusDownLine24Icon';",
+        "android": "glyph_26_table_row_plus_down_line_24",
+        "ios": "glyph26_tableRowPlusDownLine_24",
+        "middle": "glyph-26_table-row-plus-down-line_24",
+        "cdn": "glyph-26_table-row-plus-down-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_table-row-plus-down-line_24.svg"
+    },
+    "TableRowPlusUpLine24Icon": {
+        "description": "",
+        "web": "TableRowPlusUpLine24Icon",
+        "webComponent": "import { TableRowPlusUpLine24Icon } from '@alfalab/icons-glyph-26/TableRowPlusUpLine24Icon';",
+        "android": "glyph_26_table_row_plus_up_line_24",
+        "ios": "glyph26_tableRowPlusUpLine_24",
+        "middle": "glyph-26_table-row-plus-up-line_24",
+        "cdn": "glyph-26_table-row-plus-up-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_table-row-plus-up-line_24.svg"
+    },
     "TabletHorizontalLine20Icon": {
         "description": "",
         "web": "TabletHorizontalLine20Icon",
