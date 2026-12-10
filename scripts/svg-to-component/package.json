@@ -3,6 +3,7 @@
     "version": "0.0.0",
     "private": true,
     "license": "MIT",
+    "bin": "./dist/bin.mjs",
     "type": "module",
     "exports": {
         "./package.json": "./package.json",
@@ -11,7 +12,6 @@
             "types": "./dist/index.d.mts"
         }
     },
-    "bin": "./dist/bin.mjs",
     "scripts": {
         "bootstrap": "tsc",
         "clean": "rimraf dist tsconfig.tsbuildinfo"
