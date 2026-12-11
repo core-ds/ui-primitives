@@ -4,7 +4,7 @@
     "include": [
         "${configDir}/lint-staged.config.mjs",
         "${configDir}/lint-svg.config.ts",
-        "${configDir}/prettier.config.mjs"
+        "${configDir}/oxfmt.config.mts"
     ],
     "compilerOptions": {
         "noEmit": true,
