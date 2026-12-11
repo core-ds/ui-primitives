@@ -1,0 +1,19 @@
+name: delete closed pull request branch
+
+on:
+    pull_request:
+        types: [closed]
+
+permissions: {} # each job should define its own permission explicitly
+
+jobs:
+    delete-branch:
+        permissions:
+            contents: write
+        runs-on: ubuntu-latest
+        if: github.event.pull_request.head.repo.full_name == github.repository && !github.event.pull_request.merged
+        steps:
+            - name: Delete branch
+              run: gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/${{ github.head_ref }}"
+              env:
+                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
