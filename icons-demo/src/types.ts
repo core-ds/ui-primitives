@@ -1,14 +1,15 @@
 import React, { SVGProps } from 'react';
 
-import { MetaInfo, MetaOptions } from './shared/config/types';
+import { MetaInfo } from './shared/config/types';
 
 export enum Asset {
     ICONS = 'icons',
     LOGOTYPE = 'logotype',
     FLAG = 'flag',
+    LOTTIE = 'lottie',
 }
 
-export enum IconPackageName {
+export enum PackName {
     GLYPH = 'glyph',
     GLYPH_26 = 'glyph-26',
     ROCKY = 'rocky',
@@ -25,12 +26,10 @@ export enum IconPackageName {
 }
 
 export type IconCardData = Omit<MetaInfo, 'description'> & {
-    packageName: IconPackageName;
+    packageName: PackName;
 };
 
-export const CopyType: Record<string, MetaOptions> = {
-    WEB_COMPONENT: 'webComponent',
-} as const;
+export const CodeType: string[] = ['webComponent', 'webImport'] as const;
 
 export type AnyIcon = Record<string, React.FC<SVGProps<SVGSVGElement>>>;
 
@@ -42,3 +41,12 @@ export enum DeprecatedType {
     DEPRECATED = 'deprecated',
     NO_REPLACE = 'no_replace',
 }
+
+export interface LottieItem {
+    middle: string;
+    data: unknown;
+}
+
+export type DeprecatedAsset = Partial<Record<string, { replacement: string; date: string }>>;
+
+export type Intersect<T> = (T extends any ? (x: T) => any : never) extends (x: infer R) => any ? R : never;

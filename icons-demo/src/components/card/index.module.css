@@ -1,0 +1,37 @@
+@import '../../vars.css';
+
+.card {
+    height: 180px;
+    width: 100%;
+    padding: var(--icon-wrapper-padding);
+    border-radius: var(--border-radius-12);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    cursor: pointer;
+}
+
+.deprecated {
+    align-self: end;
+    padding: var(--gap-2) var(--gap-6);
+    border-radius: var(--border-radius-6);
+}
+
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: calc(100% - var(--icon-wrapper-padding) * 2);
+}
+
+.title {
+    margin-top: auto;
+    word-break: break-word;
+}
+
+.popperClassName {
+    border-radius: var(--border-radius-8);
+    overflow: hidden;
+}
