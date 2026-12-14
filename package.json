@@ -23,7 +23,7 @@
     "devDependencies": {
         "@changesets/changelog-github": "^2.0.1",
         "@changesets/cli": "^3.1.0",
-        "@tsconfig/node24": "catalog:",
+        "@tsconfig/node26": "catalog:",
         "@types/node": "catalog:",
         "@typescript/native": "catalog:",
         "build-cdn": "workspace:*",
