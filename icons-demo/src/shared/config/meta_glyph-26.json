@@ -99,6 +99,16 @@
         "cdn": "glyph-26_action-coins-cny-rub-line_32",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_action-coins-cny-rub-line_32.svg"
     },
+    "ActionInternationalTransfers32ColorIcon": {
+        "description": "",
+        "web": "ActionInternationalTransfers32ColorIcon",
+        "webComponent": "import { ActionInternationalTransfers32ColorIcon } from '@alfalab/icons-glyph-26/ActionInternationalTransfers32ColorIcon';",
+        "android": "glyph_26_action_international_transfers_32_color",
+        "ios": "glyph26_actionInternationalTransfers_32_color",
+        "middle": "glyph-26_action-international-transfers_32_color",
+        "cdn": "glyph-26_action-international-transfers_32_color",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_action-international-transfers_32_color.svg"
+    },
     "ActionPaymentLine32Icon": {
         "description": "",
         "web": "ActionPaymentLine32Icon",
