@@ -1,5 +1,11 @@
 # ui-primitives
 
+## 36.27.0
+
+### Minor Changes
+
+- [#1281](https://github.com/core-ds/ui-primitives/pull/1281) [`247d57f`](https://github.com/core-ds/ui-primitives/commit/247d57fc8827b29283fd1446b8f185954125356a) Thanks [@Oladii](https://github.com/Oladii)! -
+
 ## 36.26.0
 
 ### Minor Changes
