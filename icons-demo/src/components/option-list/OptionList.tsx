@@ -1,13 +1,11 @@
 import React from 'react';
-
-import { DeprecatedType, IconCardData } from '../../types';
+import camelCase from 'camelcase';
+import { DeprecatedType, IconCardData, LottieItem } from '../../types';
 import { OptionContentCopy } from './components/option-content-copy';
 import { OptionContentDeprecated } from './components/option-content-deprecated';
 import { exhaustiveCheck } from '../../shared/utils';
 import { MetaOptions } from '../../shared/config/types';
-import { getDeprecatedAssets } from '../../shared/helpers';
-
-const ALL_DEPRECATED_ICONS = getDeprecatedAssets();
+import { ALL_DEPRECATED_ICONS, DEPRECATED_LOTTIE } from '../../shared/helpers';
 
 const getOption = (key: MetaOptions) => {
     switch (key) {
@@ -69,7 +67,29 @@ export function getOptionsList(data: IconCardData) {
     const { middle } = data;
     if (!ALL_DEPRECATED_ICONS.hasOwnProperty(middle)) {
         return generateOptionList(data);
-    } else if (ALL_DEPRECATED_ICONS[middle].replacement) {
+    } else if (ALL_DEPRECATED_ICONS[middle]?.replacement) {
+        return getDeprecatedOptionWithReplace(ALL_DEPRECATED_ICONS[middle].replacement);
+    } else {
+        return DEPRECATED_OPTION_WITHOUT_REPLACE;
+    }
+}
+
+export function getLottieOptionsList(data: LottieItem) {
+    const { middle } = data;
+    if (!DEPRECATED_LOTTIE.hasOwnProperty(middle)) {
+        return [
+            {
+                key: 'middle',
+                content: <OptionContentCopy text="Мидл имя лотти" />,
+                value: middle,
+            },
+            {
+                key: 'webImport',
+                content: <OptionContentCopy text="Импорт из примитивов" />,
+                value: `import ${camelCase(middle)} from 'ui-primitives/lottie/${middle}.json';`,
+            },
+        ];
+    } else if (ALL_DEPRECATED_ICONS[middle]?.replacement) {
         return getDeprecatedOptionWithReplace(ALL_DEPRECATED_ICONS[middle].replacement);
     } else {
         return DEPRECATED_OPTION_WITHOUT_REPLACE;

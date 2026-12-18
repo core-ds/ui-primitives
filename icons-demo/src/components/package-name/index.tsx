@@ -2,10 +2,10 @@ import React, { FC } from 'react';
 import { Typography } from '@alfalab/core-components/typography';
 
 import { formatPackageName } from '../../shared/utils';
-import { Asset, IconPackageName } from '../../types';
+import { PackName } from '../../types';
 
 interface Props {
-    packageName: IconPackageName | Asset;
+    packageName: PackName;
 }
 
 export const PackageName: FC<Props> = ({ packageName }) => {
