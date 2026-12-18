@@ -23,7 +23,7 @@ interface Props extends Pick<MetaInfo, 'middle'>, Pick<RenderIconParams, 'Icon'>
 }
 
 export const IconCard: FC<Props> = memo(({ middle, Icon, dropDownData, onOptionClick }) => {
-    const colors = middle.includes('white') ? 'inverted' : 'default';
+    const colors = middle.endsWith('_white') ? 'inverted' : 'default';
     const colorStyles = colorsStyles[colors];
     const deprecated = ALL_DEPRECATED_ICONS.hasOwnProperty(middle);
 
