@@ -8,7 +8,7 @@ import { getLottieOptionsList } from '../option-list/OptionList';
 
 export const LottieCard: FC<{ item: LottieItem } & Pick<CardProps, 'onSelect'>> = ({ item, onSelect }) => {
     const [play, setPlay] = useState(false);
-    const colors = item.middle.includes('white') ? 'inverted' : 'default';
+    const colors = item.middle.endsWith('_white') ? 'inverted' : 'default';
 
     return (
         <Card
