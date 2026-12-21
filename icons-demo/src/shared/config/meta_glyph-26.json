@@ -1099,6 +1099,26 @@
         "cdn": "glyph-26_arrow-right_24",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_arrow-right_24.svg"
     },
+    "ArrowTriangleOvalCcwLine24Icon": {
+        "description": "",
+        "web": "ArrowTriangleOvalCcwLine24Icon",
+        "webComponent": "import { ArrowTriangleOvalCcwLine24Icon } from '@alfalab/icons-glyph-26/ArrowTriangleOvalCcwLine24Icon';",
+        "android": "glyph_26_arrow_triangle_oval_ccw_line_24",
+        "ios": "glyph26_arrowTriangleOvalCcwLine_24",
+        "middle": "glyph-26_arrow-triangle-oval-ccw-line_24",
+        "cdn": "glyph-26_arrow-triangle-oval-ccw-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_arrow-triangle-oval-ccw-line_24.svg"
+    },
+    "ArrowTriangleOvalCcw24Icon": {
+        "description": "",
+        "web": "ArrowTriangleOvalCcw24Icon",
+        "webComponent": "import { ArrowTriangleOvalCcw24Icon } from '@alfalab/icons-glyph-26/ArrowTriangleOvalCcw24Icon';",
+        "android": "glyph_26_arrow_triangle_oval_ccw_24",
+        "ios": "glyph26_arrowTriangleOvalCcw_24",
+        "middle": "glyph-26_arrow-triangle-oval-ccw_24",
+        "cdn": "glyph-26_arrow-triangle-oval-ccw_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_arrow-triangle-oval-ccw_24.svg"
+    },
     "ArrowTriangleRoundCwLine20Icon": {
         "description": "",
         "web": "ArrowTriangleRoundCwLine20Icon",
@@ -1838,6 +1858,36 @@
         "middle": "glyph-26_arrows-triangle-merge-down_24",
         "cdn": "glyph-26_arrows-triangle-merge-down_24",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_arrows-triangle-merge-down_24.svg"
+    },
+    "ArrowsTriangleOvalCcwLine20Icon": {
+        "description": "",
+        "web": "ArrowsTriangleOvalCcwLine20Icon",
+        "webComponent": "import { ArrowsTriangleOvalCcwLine20Icon } from '@alfalab/icons-glyph-26/ArrowsTriangleOvalCcwLine20Icon';",
+        "android": "glyph_26_arrows_triangle_oval_ccw_line_20",
+        "ios": "glyph26_arrowsTriangleOvalCcwLine_20",
+        "middle": "glyph-26_arrows-triangle-oval-ccw-line_20",
+        "cdn": "glyph-26_arrows-triangle-oval-ccw-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_arrows-triangle-oval-ccw-line_20.svg"
+    },
+    "ArrowsTriangleOvalCcwLine24Icon": {
+        "description": "",
+        "web": "ArrowsTriangleOvalCcwLine24Icon",
+        "webComponent": "import { ArrowsTriangleOvalCcwLine24Icon } from '@alfalab/icons-glyph-26/ArrowsTriangleOvalCcwLine24Icon';",
+        "android": "glyph_26_arrows_triangle_oval_ccw_line_24",
+        "ios": "glyph26_arrowsTriangleOvalCcwLine_24",
+        "middle": "glyph-26_arrows-triangle-oval-ccw-line_24",
+        "cdn": "glyph-26_arrows-triangle-oval-ccw-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_arrows-triangle-oval-ccw-line_24.svg"
+    },
+    "ArrowsTriangleOvalCcwThinline20Icon": {
+        "description": "",
+        "web": "ArrowsTriangleOvalCcwThinline20Icon",
+        "webComponent": "import { ArrowsTriangleOvalCcwThinline20Icon } from '@alfalab/icons-glyph-26/ArrowsTriangleOvalCcwThinline20Icon';",
+        "android": "glyph_26_arrows_triangle_oval_ccw_thinline_20",
+        "ios": "glyph26_arrowsTriangleOvalCcwThinline_20",
+        "middle": "glyph-26_arrows-triangle-oval-ccw-thinline_20",
+        "cdn": "glyph-26_arrows-triangle-oval-ccw-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_arrows-triangle-oval-ccw-thinline_20.svg"
     },
     "ArrowsTriangleRightLeftCurvedLine20Icon": {
         "description": "",
