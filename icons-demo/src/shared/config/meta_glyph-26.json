@@ -2169,6 +2169,36 @@
         "cdn": "glyph-26_asterisk-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_asterisk-thinline_20.svg"
     },
+    "AsterisksLine20Icon": {
+        "description": "",
+        "web": "AsterisksLine20Icon",
+        "webComponent": "import { AsterisksLine20Icon } from '@alfalab/icons-glyph-26/AsterisksLine20Icon';",
+        "android": "glyph_26_asterisks_line_20",
+        "ios": "glyph26_asterisksLine_20",
+        "middle": "glyph-26_asterisks-line_20",
+        "cdn": "glyph-26_asterisks-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_asterisks-line_20.svg"
+    },
+    "AsterisksLine24Icon": {
+        "description": "",
+        "web": "AsterisksLine24Icon",
+        "webComponent": "import { AsterisksLine24Icon } from '@alfalab/icons-glyph-26/AsterisksLine24Icon';",
+        "android": "glyph_26_asterisks_line_24",
+        "ios": "glyph26_asterisksLine_24",
+        "middle": "glyph-26_asterisks-line_24",
+        "cdn": "glyph-26_asterisks-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_asterisks-line_24.svg"
+    },
+    "AsterisksThinline20Icon": {
+        "description": "",
+        "web": "AsterisksThinline20Icon",
+        "webComponent": "import { AsterisksThinline20Icon } from '@alfalab/icons-glyph-26/AsterisksThinline20Icon';",
+        "android": "glyph_26_asterisks_thinline_20",
+        "ios": "glyph26_asterisksThinline_20",
+        "middle": "glyph-26_asterisks-thinline_20",
+        "cdn": "glyph-26_asterisks-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_asterisks-thinline_20.svg"
+    },
     "AtLine20Icon": {
         "description": "",
         "web": "AtLine20Icon",
@@ -2578,6 +2608,26 @@
         "middle": "glyph-26_balcony_24",
         "cdn": "glyph-26_balcony_24",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_balcony_24.svg"
+    },
+    "BankAlfaLine24Icon": {
+        "description": "",
+        "web": "BankAlfaLine24Icon",
+        "webComponent": "import { BankAlfaLine24Icon } from '@alfalab/icons-glyph-26/BankAlfaLine24Icon';",
+        "android": "glyph_26_bank_alfa_line_24",
+        "ios": "glyph26_bankAlfaLine_24",
+        "middle": "glyph-26_bank-alfa-line_24",
+        "cdn": "glyph-26_bank-alfa-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_bank-alfa-line_24.svg"
+    },
+    "BankBubbleLine24Icon": {
+        "description": "",
+        "web": "BankBubbleLine24Icon",
+        "webComponent": "import { BankBubbleLine24Icon } from '@alfalab/icons-glyph-26/BankBubbleLine24Icon';",
+        "android": "glyph_26_bank_bubble_line_24",
+        "ios": "glyph26_bankBubbleLine_24",
+        "middle": "glyph-26_bank-bubble-line_24",
+        "cdn": "glyph-26_bank-bubble-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_bank-bubble-line_24.svg"
     },
     "BankCardArrowDownLine20Icon": {
         "description": "",
@@ -6219,6 +6269,66 @@
         "cdn": "glyph-26_cargo-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_cargo-thinline_20.svg"
     },
+    "CashRegisterLine20Icon": {
+        "description": "",
+        "web": "CashRegisterLine20Icon",
+        "webComponent": "import { CashRegisterLine20Icon } from '@alfalab/icons-glyph-26/CashRegisterLine20Icon';",
+        "android": "glyph_26_cash_register_line_20",
+        "ios": "glyph26_cashRegisterLine_20",
+        "middle": "glyph-26_cash-register-line_20",
+        "cdn": "glyph-26_cash-register-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_cash-register-line_20.svg"
+    },
+    "CashRegisterLine24Icon": {
+        "description": "",
+        "web": "CashRegisterLine24Icon",
+        "webComponent": "import { CashRegisterLine24Icon } from '@alfalab/icons-glyph-26/CashRegisterLine24Icon';",
+        "android": "glyph_26_cash_register_line_24",
+        "ios": "glyph26_cashRegisterLine_24",
+        "middle": "glyph-26_cash-register-line_24",
+        "cdn": "glyph-26_cash-register-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_cash-register-line_24.svg"
+    },
+    "CashRegisterTerminalLine20Icon": {
+        "description": "",
+        "web": "CashRegisterTerminalLine20Icon",
+        "webComponent": "import { CashRegisterTerminalLine20Icon } from '@alfalab/icons-glyph-26/CashRegisterTerminalLine20Icon';",
+        "android": "glyph_26_cash_register_terminal_line_20",
+        "ios": "glyph26_cashRegisterTerminalLine_20",
+        "middle": "glyph-26_cash-register-terminal-line_20",
+        "cdn": "glyph-26_cash-register-terminal-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_cash-register-terminal-line_20.svg"
+    },
+    "CashRegisterTerminalLine24Icon": {
+        "description": "",
+        "web": "CashRegisterTerminalLine24Icon",
+        "webComponent": "import { CashRegisterTerminalLine24Icon } from '@alfalab/icons-glyph-26/CashRegisterTerminalLine24Icon';",
+        "android": "glyph_26_cash_register_terminal_line_24",
+        "ios": "glyph26_cashRegisterTerminalLine_24",
+        "middle": "glyph-26_cash-register-terminal-line_24",
+        "cdn": "glyph-26_cash-register-terminal-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_cash-register-terminal-line_24.svg"
+    },
+    "CashRegisterTerminalThinline20Icon": {
+        "description": "",
+        "web": "CashRegisterTerminalThinline20Icon",
+        "webComponent": "import { CashRegisterTerminalThinline20Icon } from '@alfalab/icons-glyph-26/CashRegisterTerminalThinline20Icon';",
+        "android": "glyph_26_cash_register_terminal_thinline_20",
+        "ios": "glyph26_cashRegisterTerminalThinline_20",
+        "middle": "glyph-26_cash-register-terminal-thinline_20",
+        "cdn": "glyph-26_cash-register-terminal-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_cash-register-terminal-thinline_20.svg"
+    },
+    "CashRegisterThinline20Icon": {
+        "description": "",
+        "web": "CashRegisterThinline20Icon",
+        "webComponent": "import { CashRegisterThinline20Icon } from '@alfalab/icons-glyph-26/CashRegisterThinline20Icon';",
+        "android": "glyph_26_cash_register_thinline_20",
+        "ios": "glyph26_cashRegisterThinline_20",
+        "middle": "glyph-26_cash-register-thinline_20",
+        "cdn": "glyph-26_cash-register-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_cash-register-thinline_20.svg"
+    },
     "CatalogLine20Icon": {
         "description": "",
         "web": "CatalogLine20Icon",
@@ -6498,6 +6608,36 @@
         "middle": "glyph-26_chart-circles-thinline_20",
         "cdn": "glyph-26_chart-circles-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_chart-circles-thinline_20.svg"
+    },
+    "ChartColumnAscArrowLine20Icon": {
+        "description": "",
+        "web": "ChartColumnAscArrowLine20Icon",
+        "webComponent": "import { ChartColumnAscArrowLine20Icon } from '@alfalab/icons-glyph-26/ChartColumnAscArrowLine20Icon';",
+        "android": "glyph_26_chart_column_asc_arrow_line_20",
+        "ios": "glyph26_chartColumnAscArrowLine_20",
+        "middle": "glyph-26_chart-column-asc-arrow-line_20",
+        "cdn": "glyph-26_chart-column-asc-arrow-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_chart-column-asc-arrow-line_20.svg"
+    },
+    "ChartColumnAscArrowLine24Icon": {
+        "description": "",
+        "web": "ChartColumnAscArrowLine24Icon",
+        "webComponent": "import { ChartColumnAscArrowLine24Icon } from '@alfalab/icons-glyph-26/ChartColumnAscArrowLine24Icon';",
+        "android": "glyph_26_chart_column_asc_arrow_line_24",
+        "ios": "glyph26_chartColumnAscArrowLine_24",
+        "middle": "glyph-26_chart-column-asc-arrow-line_24",
+        "cdn": "glyph-26_chart-column-asc-arrow-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_chart-column-asc-arrow-line_24.svg"
+    },
+    "ChartColumnAscArrowThinline20Icon": {
+        "description": "",
+        "web": "ChartColumnAscArrowThinline20Icon",
+        "webComponent": "import { ChartColumnAscArrowThinline20Icon } from '@alfalab/icons-glyph-26/ChartColumnAscArrowThinline20Icon';",
+        "android": "glyph_26_chart_column_asc_arrow_thinline_20",
+        "ios": "glyph26_chartColumnAscArrowThinline_20",
+        "middle": "glyph-26_chart-column-asc-arrow-thinline_20",
+        "cdn": "glyph-26_chart-column-asc-arrow-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_chart-column-asc-arrow-thinline_20.svg"
     },
     "ChartColumnAscFullOutlineLine24Icon": {
         "description": "",
@@ -9769,6 +9909,36 @@
         "cdn": "glyph-26_divide-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_divide-thinline_20.svg"
     },
+    "Document1CLine20Icon": {
+        "description": "",
+        "web": "Document1CLine20Icon",
+        "webComponent": "import { Document1CLine20Icon } from '@alfalab/icons-glyph-26/Document1CLine20Icon';",
+        "android": "glyph_26_document_1c_line_20",
+        "ios": "glyph26_document1cLine_20",
+        "middle": "glyph-26_document-1c-line_20",
+        "cdn": "glyph-26_document-1c-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-1c-line_20.svg"
+    },
+    "Document1CLine24Icon": {
+        "description": "",
+        "web": "Document1CLine24Icon",
+        "webComponent": "import { Document1CLine24Icon } from '@alfalab/icons-glyph-26/Document1CLine24Icon';",
+        "android": "glyph_26_document_1c_line_24",
+        "ios": "glyph26_document1cLine_24",
+        "middle": "glyph-26_document-1c-line_24",
+        "cdn": "glyph-26_document-1c-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-1c-line_24.svg"
+    },
+    "Document1CThinline20Icon": {
+        "description": "",
+        "web": "Document1CThinline20Icon",
+        "webComponent": "import { Document1CThinline20Icon } from '@alfalab/icons-glyph-26/Document1CThinline20Icon';",
+        "android": "glyph_26_document_1c_thinline_20",
+        "ios": "glyph26_document1cThinline_20",
+        "middle": "glyph-26_document-1c-thinline_20",
+        "cdn": "glyph-26_document-1c-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-1c-thinline_20.svg"
+    },
     "DocumentArrowCwLine20Icon": {
         "description": "",
         "web": "DocumentArrowCwLine20Icon",
@@ -9949,6 +10119,36 @@
         "cdn": "glyph-26_document-coins-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-coins-thinline_20.svg"
     },
+    "DocumentDocLine20Icon": {
+        "description": "",
+        "web": "DocumentDocLine20Icon",
+        "webComponent": "import { DocumentDocLine20Icon } from '@alfalab/icons-glyph-26/DocumentDocLine20Icon';",
+        "android": "glyph_26_document_doc_line_20",
+        "ios": "glyph26_documentDocLine_20",
+        "middle": "glyph-26_document-doc-line_20",
+        "cdn": "glyph-26_document-doc-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-doc-line_20.svg"
+    },
+    "DocumentDocLine24Icon": {
+        "description": "",
+        "web": "DocumentDocLine24Icon",
+        "webComponent": "import { DocumentDocLine24Icon } from '@alfalab/icons-glyph-26/DocumentDocLine24Icon';",
+        "android": "glyph_26_document_doc_line_24",
+        "ios": "glyph26_documentDocLine_24",
+        "middle": "glyph-26_document-doc-line_24",
+        "cdn": "glyph-26_document-doc-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-doc-line_24.svg"
+    },
+    "DocumentDocThinline20Icon": {
+        "description": "",
+        "web": "DocumentDocThinline20Icon",
+        "webComponent": "import { DocumentDocThinline20Icon } from '@alfalab/icons-glyph-26/DocumentDocThinline20Icon';",
+        "android": "glyph_26_document_doc_thinline_20",
+        "ios": "glyph26_documentDocThinline_20",
+        "middle": "glyph-26_document-doc-thinline_20",
+        "cdn": "glyph-26_document-doc-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-doc-thinline_20.svg"
+    },
     "DocumentDotLine20Icon": {
         "description": "",
         "web": "DocumentDotLine20Icon",
@@ -9998,6 +10198,36 @@
         "middle": "glyph-26_document-dot_24",
         "cdn": "glyph-26_document-dot_24",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-dot_24.svg"
+    },
+    "DocumentExcelLine20Icon": {
+        "description": "",
+        "web": "DocumentExcelLine20Icon",
+        "webComponent": "import { DocumentExcelLine20Icon } from '@alfalab/icons-glyph-26/DocumentExcelLine20Icon';",
+        "android": "glyph_26_document_excel_line_20",
+        "ios": "glyph26_documentExcelLine_20",
+        "middle": "glyph-26_document-excel-line_20",
+        "cdn": "glyph-26_document-excel-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-excel-line_20.svg"
+    },
+    "DocumentExcelLine24Icon": {
+        "description": "",
+        "web": "DocumentExcelLine24Icon",
+        "webComponent": "import { DocumentExcelLine24Icon } from '@alfalab/icons-glyph-26/DocumentExcelLine24Icon';",
+        "android": "glyph_26_document_excel_line_24",
+        "ios": "glyph26_documentExcelLine_24",
+        "middle": "glyph-26_document-excel-line_24",
+        "cdn": "glyph-26_document-excel-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-excel-line_24.svg"
+    },
+    "DocumentExcelThinline20Icon": {
+        "description": "",
+        "web": "DocumentExcelThinline20Icon",
+        "webComponent": "import { DocumentExcelThinline20Icon } from '@alfalab/icons-glyph-26/DocumentExcelThinline20Icon';",
+        "android": "glyph_26_document_excel_thinline_20",
+        "ios": "glyph26_documentExcelThinline_20",
+        "middle": "glyph-26_document-excel-thinline_20",
+        "cdn": "glyph-26_document-excel-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-excel-thinline_20.svg"
     },
     "DocumentFlareLine20Icon": {
         "description": "",
@@ -10279,6 +10509,46 @@
         "cdn": "glyph-26_document-house-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-house-thinline_20.svg"
     },
+    "DocumentImageLine24Icon": {
+        "description": "",
+        "web": "DocumentImageLine24Icon",
+        "webComponent": "import { DocumentImageLine24Icon } from '@alfalab/icons-glyph-26/DocumentImageLine24Icon';",
+        "android": "glyph_26_document_image_line_24",
+        "ios": "glyph26_documentImageLine_24",
+        "middle": "glyph-26_document-image-line_24",
+        "cdn": "glyph-26_document-image-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-image-line_24.svg"
+    },
+    "DocumentImageOffLine24Icon": {
+        "description": "",
+        "web": "DocumentImageOffLine24Icon",
+        "webComponent": "import { DocumentImageOffLine24Icon } from '@alfalab/icons-glyph-26/DocumentImageOffLine24Icon';",
+        "android": "glyph_26_document_image_off_line_24",
+        "ios": "glyph26_documentImageOffLine_24",
+        "middle": "glyph-26_document-image-off-line_24",
+        "cdn": "glyph-26_document-image-off-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-image-off-line_24.svg"
+    },
+    "DocumentImageOff24Icon": {
+        "description": "",
+        "web": "DocumentImageOff24Icon",
+        "webComponent": "import { DocumentImageOff24Icon } from '@alfalab/icons-glyph-26/DocumentImageOff24Icon';",
+        "android": "glyph_26_document_image_off_24",
+        "ios": "glyph26_documentImageOff_24",
+        "middle": "glyph-26_document-image-off_24",
+        "cdn": "glyph-26_document-image-off_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-image-off_24.svg"
+    },
+    "DocumentImage24Icon": {
+        "description": "",
+        "web": "DocumentImage24Icon",
+        "webComponent": "import { DocumentImage24Icon } from '@alfalab/icons-glyph-26/DocumentImage24Icon';",
+        "android": "glyph_26_document_image_24",
+        "ios": "glyph26_documentImage_24",
+        "middle": "glyph-26_document-image_24",
+        "cdn": "glyph-26_document-image_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-image_24.svg"
+    },
     "DocumentInformationLine20Icon": {
         "description": "",
         "web": "DocumentInformationLine20Icon",
@@ -10489,6 +10759,36 @@
         "cdn": "glyph-26_document-off-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-off-thinline_20.svg"
     },
+    "DocumentPdfLine20Icon": {
+        "description": "",
+        "web": "DocumentPdfLine20Icon",
+        "webComponent": "import { DocumentPdfLine20Icon } from '@alfalab/icons-glyph-26/DocumentPdfLine20Icon';",
+        "android": "glyph_26_document_pdf_line_20",
+        "ios": "glyph26_documentPdfLine_20",
+        "middle": "glyph-26_document-pdf-line_20",
+        "cdn": "glyph-26_document-pdf-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-pdf-line_20.svg"
+    },
+    "DocumentPdfLine24Icon": {
+        "description": "",
+        "web": "DocumentPdfLine24Icon",
+        "webComponent": "import { DocumentPdfLine24Icon } from '@alfalab/icons-glyph-26/DocumentPdfLine24Icon';",
+        "android": "glyph_26_document_pdf_line_24",
+        "ios": "glyph26_documentPdfLine_24",
+        "middle": "glyph-26_document-pdf-line_24",
+        "cdn": "glyph-26_document-pdf-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-pdf-line_24.svg"
+    },
+    "DocumentPdfThinline20Icon": {
+        "description": "",
+        "web": "DocumentPdfThinline20Icon",
+        "webComponent": "import { DocumentPdfThinline20Icon } from '@alfalab/icons-glyph-26/DocumentPdfThinline20Icon';",
+        "android": "glyph_26_document_pdf_thinline_20",
+        "ios": "glyph26_documentPdfThinline_20",
+        "middle": "glyph-26_document-pdf-thinline_20",
+        "cdn": "glyph-26_document-pdf-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-pdf-thinline_20.svg"
+    },
     "DocumentPercentLine20Icon": {
         "description": "",
         "web": "DocumentPercentLine20Icon",
@@ -10639,6 +10939,36 @@
         "cdn": "glyph-26_document-stack-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-stack-thinline_20.svg"
     },
+    "DocumentStarLine20Icon": {
+        "description": "",
+        "web": "DocumentStarLine20Icon",
+        "webComponent": "import { DocumentStarLine20Icon } from '@alfalab/icons-glyph-26/DocumentStarLine20Icon';",
+        "android": "glyph_26_document_star_line_20",
+        "ios": "glyph26_documentStarLine_20",
+        "middle": "glyph-26_document-star-line_20",
+        "cdn": "glyph-26_document-star-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-star-line_20.svg"
+    },
+    "DocumentStarLine24Icon": {
+        "description": "",
+        "web": "DocumentStarLine24Icon",
+        "webComponent": "import { DocumentStarLine24Icon } from '@alfalab/icons-glyph-26/DocumentStarLine24Icon';",
+        "android": "glyph_26_document_star_line_24",
+        "ios": "glyph26_documentStarLine_24",
+        "middle": "glyph-26_document-star-line_24",
+        "cdn": "glyph-26_document-star-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-star-line_24.svg"
+    },
+    "DocumentStarThinline20Icon": {
+        "description": "",
+        "web": "DocumentStarThinline20Icon",
+        "webComponent": "import { DocumentStarThinline20Icon } from '@alfalab/icons-glyph-26/DocumentStarThinline20Icon';",
+        "android": "glyph_26_document_star_thinline_20",
+        "ios": "glyph26_documentStarThinline_20",
+        "middle": "glyph-26_document-star-thinline_20",
+        "cdn": "glyph-26_document-star-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-star-thinline_20.svg"
+    },
     "DocumentStopLine20Icon": {
         "description": "",
         "web": "DocumentStopLine20Icon",
@@ -10709,6 +11039,36 @@
         "cdn": "glyph-26_document-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-thinline_20.svg"
     },
+    "DocumentTxtLine20Icon": {
+        "description": "",
+        "web": "DocumentTxtLine20Icon",
+        "webComponent": "import { DocumentTxtLine20Icon } from '@alfalab/icons-glyph-26/DocumentTxtLine20Icon';",
+        "android": "glyph_26_document_txt_line_20",
+        "ios": "glyph26_documentTxtLine_20",
+        "middle": "glyph-26_document-txt-line_20",
+        "cdn": "glyph-26_document-txt-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-txt-line_20.svg"
+    },
+    "DocumentTxtLine24Icon": {
+        "description": "",
+        "web": "DocumentTxtLine24Icon",
+        "webComponent": "import { DocumentTxtLine24Icon } from '@alfalab/icons-glyph-26/DocumentTxtLine24Icon';",
+        "android": "glyph_26_document_txt_line_24",
+        "ios": "glyph26_documentTxtLine_24",
+        "middle": "glyph-26_document-txt-line_24",
+        "cdn": "glyph-26_document-txt-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-txt-line_24.svg"
+    },
+    "DocumentTxtThinline20Icon": {
+        "description": "",
+        "web": "DocumentTxtThinline20Icon",
+        "webComponent": "import { DocumentTxtThinline20Icon } from '@alfalab/icons-glyph-26/DocumentTxtThinline20Icon';",
+        "android": "glyph_26_document_txt_thinline_20",
+        "ios": "glyph26_documentTxtThinline_20",
+        "middle": "glyph-26_document-txt-thinline_20",
+        "cdn": "glyph-26_document-txt-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-txt-thinline_20.svg"
+    },
     "DocumentUserLine20Icon": {
         "description": "",
         "web": "DocumentUserLine20Icon",
@@ -10738,6 +11098,36 @@
         "middle": "glyph-26_document-user-thinline_20",
         "cdn": "glyph-26_document-user-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-user-thinline_20.svg"
+    },
+    "DocumentZipLine20Icon": {
+        "description": "",
+        "web": "DocumentZipLine20Icon",
+        "webComponent": "import { DocumentZipLine20Icon } from '@alfalab/icons-glyph-26/DocumentZipLine20Icon';",
+        "android": "glyph_26_document_zip_line_20",
+        "ios": "glyph26_documentZipLine_20",
+        "middle": "glyph-26_document-zip-line_20",
+        "cdn": "glyph-26_document-zip-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-zip-line_20.svg"
+    },
+    "DocumentZipLine24Icon": {
+        "description": "",
+        "web": "DocumentZipLine24Icon",
+        "webComponent": "import { DocumentZipLine24Icon } from '@alfalab/icons-glyph-26/DocumentZipLine24Icon';",
+        "android": "glyph_26_document_zip_line_24",
+        "ios": "glyph26_documentZipLine_24",
+        "middle": "glyph-26_document-zip-line_24",
+        "cdn": "glyph-26_document-zip-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-zip-line_24.svg"
+    },
+    "DocumentZipThinline20Icon": {
+        "description": "",
+        "web": "DocumentZipThinline20Icon",
+        "webComponent": "import { DocumentZipThinline20Icon } from '@alfalab/icons-glyph-26/DocumentZipThinline20Icon';",
+        "android": "glyph_26_document_zip_thinline_20",
+        "ios": "glyph26_documentZipThinline_20",
+        "middle": "glyph-26_document-zip-thinline_20",
+        "cdn": "glyph-26_document-zip-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_document-zip-thinline_20.svg"
     },
     "Document20Icon": {
         "description": "",
@@ -13149,6 +13539,26 @@
         "cdn": "glyph-26_hand-heart_24",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_hand-heart_24.svg"
     },
+    "HandPercentLine24Icon": {
+        "description": "",
+        "web": "HandPercentLine24Icon",
+        "webComponent": "import { HandPercentLine24Icon } from '@alfalab/icons-glyph-26/HandPercentLine24Icon';",
+        "android": "glyph_26_hand_percent_line_24",
+        "ios": "glyph26_handPercentLine_24",
+        "middle": "glyph-26_hand-percent-line_24",
+        "cdn": "glyph-26_hand-percent-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_hand-percent-line_24.svg"
+    },
+    "HandPercent24Icon": {
+        "description": "",
+        "web": "HandPercent24Icon",
+        "webComponent": "import { HandPercent24Icon } from '@alfalab/icons-glyph-26/HandPercent24Icon';",
+        "android": "glyph_26_hand_percent_24",
+        "ios": "glyph26_handPercent_24",
+        "middle": "glyph-26_hand-percent_24",
+        "cdn": "glyph-26_hand-percent_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_hand-percent_24.svg"
+    },
     "HashLine20Icon": {
         "description": "",
         "web": "HashLine20Icon",
@@ -14308,6 +14718,36 @@
         "middle": "glyph-26_island_24",
         "cdn": "glyph-26_island_24",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_island_24.svg"
+    },
+    "JapaneseCandlesLine20Icon": {
+        "description": "",
+        "web": "JapaneseCandlesLine20Icon",
+        "webComponent": "import { JapaneseCandlesLine20Icon } from '@alfalab/icons-glyph-26/JapaneseCandlesLine20Icon';",
+        "android": "glyph_26_japanese_candles_line_20",
+        "ios": "glyph26_japaneseCandlesLine_20",
+        "middle": "glyph-26_japanese-candles-line_20",
+        "cdn": "glyph-26_japanese-candles-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_japanese-candles-line_20.svg"
+    },
+    "JapaneseCandlesLine24Icon": {
+        "description": "",
+        "web": "JapaneseCandlesLine24Icon",
+        "webComponent": "import { JapaneseCandlesLine24Icon } from '@alfalab/icons-glyph-26/JapaneseCandlesLine24Icon';",
+        "android": "glyph_26_japanese_candles_line_24",
+        "ios": "glyph26_japaneseCandlesLine_24",
+        "middle": "glyph-26_japanese-candles-line_24",
+        "cdn": "glyph-26_japanese-candles-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_japanese-candles-line_24.svg"
+    },
+    "JapaneseCandlesThinline20Icon": {
+        "description": "",
+        "web": "JapaneseCandlesThinline20Icon",
+        "webComponent": "import { JapaneseCandlesThinline20Icon } from '@alfalab/icons-glyph-26/JapaneseCandlesThinline20Icon';",
+        "android": "glyph_26_japanese_candles_thinline_20",
+        "ios": "glyph26_japaneseCandlesThinline_20",
+        "middle": "glyph-26_japanese-candles-thinline_20",
+        "cdn": "glyph-26_japanese-candles-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_japanese-candles-thinline_20.svg"
     },
     "JpyLine20Icon": {
         "description": "",
@@ -21559,6 +21999,36 @@
         "cdn": "glyph-26_sound-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_sound-thinline_20.svg"
     },
+    "SoundWaveLineLine20Icon": {
+        "description": "",
+        "web": "SoundWaveLineLine20Icon",
+        "webComponent": "import { SoundWaveLineLine20Icon } from '@alfalab/icons-glyph-26/SoundWaveLineLine20Icon';",
+        "android": "glyph_26_sound_wave_line_line_20",
+        "ios": "glyph26_soundWaveLineLine_20",
+        "middle": "glyph-26_sound-wave-line-line_20",
+        "cdn": "glyph-26_sound-wave-line-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_sound-wave-line-line_20.svg"
+    },
+    "SoundWaveLineLine24Icon": {
+        "description": "",
+        "web": "SoundWaveLineLine24Icon",
+        "webComponent": "import { SoundWaveLineLine24Icon } from '@alfalab/icons-glyph-26/SoundWaveLineLine24Icon';",
+        "android": "glyph_26_sound_wave_line_line_24",
+        "ios": "glyph26_soundWaveLineLine_24",
+        "middle": "glyph-26_sound-wave-line-line_24",
+        "cdn": "glyph-26_sound-wave-line-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_sound-wave-line-line_24.svg"
+    },
+    "SoundWaveLineThinline20Icon": {
+        "description": "",
+        "web": "SoundWaveLineThinline20Icon",
+        "webComponent": "import { SoundWaveLineThinline20Icon } from '@alfalab/icons-glyph-26/SoundWaveLineThinline20Icon';",
+        "android": "glyph_26_sound_wave_line_thinline_20",
+        "ios": "glyph26_soundWaveLineThinline_20",
+        "middle": "glyph-26_sound-wave-line-thinline_20",
+        "cdn": "glyph-26_sound-wave-line-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_sound-wave-line-thinline_20.svg"
+    },
     "Sound20Icon": {
         "description": "",
         "web": "Sound20Icon",
@@ -21878,6 +22348,36 @@
         "middle": "glyph-26_star-off-thinline_20",
         "cdn": "glyph-26_star-off-thinline_20",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_star-off-thinline_20.svg"
+    },
+    "StarPointerLine20Icon": {
+        "description": "",
+        "web": "StarPointerLine20Icon",
+        "webComponent": "import { StarPointerLine20Icon } from '@alfalab/icons-glyph-26/StarPointerLine20Icon';",
+        "android": "glyph_26_star_pointer_line_20",
+        "ios": "glyph26_starPointerLine_20",
+        "middle": "glyph-26_star-pointer-line_20",
+        "cdn": "glyph-26_star-pointer-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_star-pointer-line_20.svg"
+    },
+    "StarPointerLine24Icon": {
+        "description": "",
+        "web": "StarPointerLine24Icon",
+        "webComponent": "import { StarPointerLine24Icon } from '@alfalab/icons-glyph-26/StarPointerLine24Icon';",
+        "android": "glyph_26_star_pointer_line_24",
+        "ios": "glyph26_starPointerLine_24",
+        "middle": "glyph-26_star-pointer-line_24",
+        "cdn": "glyph-26_star-pointer-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_star-pointer-line_24.svg"
+    },
+    "StarPointerThinline20Icon": {
+        "description": "",
+        "web": "StarPointerThinline20Icon",
+        "webComponent": "import { StarPointerThinline20Icon } from '@alfalab/icons-glyph-26/StarPointerThinline20Icon';",
+        "android": "glyph_26_star_pointer_thinline_20",
+        "ios": "glyph26_starPointerThinline_20",
+        "middle": "glyph-26_star-pointer-thinline_20",
+        "cdn": "glyph-26_star-pointer-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_star-pointer-thinline_20.svg"
     },
     "StarThinline20Icon": {
         "description": "",
@@ -22358,6 +22858,36 @@
         "middle": "glyph-26_sunset_24",
         "cdn": "glyph-26_sunset_24",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_sunset_24.svg"
+    },
+    "SupermarketTrolleyLine20Icon": {
+        "description": "",
+        "web": "SupermarketTrolleyLine20Icon",
+        "webComponent": "import { SupermarketTrolleyLine20Icon } from '@alfalab/icons-glyph-26/SupermarketTrolleyLine20Icon';",
+        "android": "glyph_26_supermarket_trolley_line_20",
+        "ios": "glyph26_supermarketTrolleyLine_20",
+        "middle": "glyph-26_supermarket-trolley-line_20",
+        "cdn": "glyph-26_supermarket-trolley-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_supermarket-trolley-line_20.svg"
+    },
+    "SupermarketTrolleyLine24Icon": {
+        "description": "",
+        "web": "SupermarketTrolleyLine24Icon",
+        "webComponent": "import { SupermarketTrolleyLine24Icon } from '@alfalab/icons-glyph-26/SupermarketTrolleyLine24Icon';",
+        "android": "glyph_26_supermarket_trolley_line_24",
+        "ios": "glyph26_supermarketTrolleyLine_24",
+        "middle": "glyph-26_supermarket-trolley-line_24",
+        "cdn": "glyph-26_supermarket-trolley-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_supermarket-trolley-line_24.svg"
+    },
+    "SupermarketTrolleyThinline20Icon": {
+        "description": "",
+        "web": "SupermarketTrolleyThinline20Icon",
+        "webComponent": "import { SupermarketTrolleyThinline20Icon } from '@alfalab/icons-glyph-26/SupermarketTrolleyThinline20Icon';",
+        "android": "glyph_26_supermarket_trolley_thinline_20",
+        "ios": "glyph26_supermarketTrolleyThinline_20",
+        "middle": "glyph-26_supermarket-trolley-thinline_20",
+        "cdn": "glyph-26_supermarket-trolley-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_supermarket-trolley-thinline_20.svg"
     },
     "TShirtLine20Icon": {
         "description": "",
@@ -24498,6 +25028,36 @@
         "middle": "glyph-26_wc_24",
         "cdn": "glyph-26_wc_24",
         "url": "https://alfabank.servicecdn.ru/icons/glyph-26_wc_24.svg"
+    },
+    "WeightLine20Icon": {
+        "description": "",
+        "web": "WeightLine20Icon",
+        "webComponent": "import { WeightLine20Icon } from '@alfalab/icons-glyph-26/WeightLine20Icon';",
+        "android": "glyph_26_weight_line_20",
+        "ios": "glyph26_weightLine_20",
+        "middle": "glyph-26_weight-line_20",
+        "cdn": "glyph-26_weight-line_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_weight-line_20.svg"
+    },
+    "WeightLine24Icon": {
+        "description": "",
+        "web": "WeightLine24Icon",
+        "webComponent": "import { WeightLine24Icon } from '@alfalab/icons-glyph-26/WeightLine24Icon';",
+        "android": "glyph_26_weight_line_24",
+        "ios": "glyph26_weightLine_24",
+        "middle": "glyph-26_weight-line_24",
+        "cdn": "glyph-26_weight-line_24",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_weight-line_24.svg"
+    },
+    "WeightThinline20Icon": {
+        "description": "",
+        "web": "WeightThinline20Icon",
+        "webComponent": "import { WeightThinline20Icon } from '@alfalab/icons-glyph-26/WeightThinline20Icon';",
+        "android": "glyph_26_weight_thinline_20",
+        "ios": "glyph26_weightThinline_20",
+        "middle": "glyph-26_weight-thinline_20",
+        "cdn": "glyph-26_weight-thinline_20",
+        "url": "https://alfabank.servicecdn.ru/icons/glyph-26_weight-thinline_20.svg"
     },
     "WhiteboardLine20Icon": {
         "description": "",
