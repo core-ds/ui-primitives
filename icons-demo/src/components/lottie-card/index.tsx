@@ -2,19 +2,10 @@ import React, { MouseEventHandler, useState } from 'react';
 import { Lottie } from '@alfalab/core-components/lottie';
 import { FC } from 'react';
 import { LottieItem } from '../../types';
-import cn from 'classnames';
-
 import { Card, CardProps } from '../card';
 import { getLottieOptionsList } from '../option-list/OptionList';
-import styles from './index.module.css';
-import defaultStyles from './default.module.css';
-import invertedStyles from './inverted.module.css';
 import { DEPRECATED_LOTTIE } from '../../shared/helpers';
-
-const colorsStyles = {
-    default: defaultStyles,
-    inverted: invertedStyles,
-};
+import { IconButtonDesktop } from '@alfalab/core-components/icon-button/desktop';
 
 const PauseIcon = () => (
     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -43,7 +34,6 @@ const PlayIcon = () => (
 export const LottieCard: FC<{ item: LottieItem } & Pick<CardProps, 'onSelect'>> = ({ item, onSelect }) => {
     const [play, setPlay] = useState(false);
     const colors = item.middle.endsWith('_white') ? 'inverted' : 'default';
-    const colorStyles = colorsStyles[colors];
     const togglePlay: MouseEventHandler<HTMLButtonElement> = (event) => {
         event.stopPropagation();
 
@@ -57,9 +47,14 @@ export const LottieCard: FC<{ item: LottieItem } & Pick<CardProps, 'onSelect'>> 
             onSelect={onSelect}
             options={getLottieOptionsList(item)}
             addon={
-                <button className={cn(styles['play-pause-btn'], colorStyles['play-pause-btn'])} onClick={togglePlay}>
-                    {play ? <PauseIcon /> : <PlayIcon />}
-                </button>
+                <IconButtonDesktop
+                    onClick={togglePlay}
+                    icon={play ? PauseIcon : PlayIcon}
+                    colors={colors}
+                    view="primary"
+                    size={24}
+                    title={play ? 'Пауза' : 'Воспроизведение'}
+                />
             }
             deprecated={DEPRECATED_LOTTIE.hasOwnProperty(item.middle)}
         >
