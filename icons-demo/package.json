@@ -29,6 +29,7 @@
         "@alfalab/icons-rocky": "workspace:*",
         "@alfalab/icons-site": "workspace:*",
         "@tanstack/react-virtual": "^3.14.13",
+        "camelcase": "catalog:",
         "classnames": "^2.5.1",
         "copy-to-clipboard": "^3.3.3",
         "react": "catalog:",

@@ -1,7 +1,7 @@
 import React, { FC } from 'react';
-import { BaseOption, OptionsList } from '@alfalab/core-components/select/modern/shared';
+import { BaseOption, OptionsList } from '@alfalab/core-components/select/shared';
+import { noop } from '@alfalab/core-components/shared';
 
-import { noop } from '../../shared/utils';
 import { getOptionsList } from './OptionList';
 import { IconCardData } from '../../types';
 

@@ -1,7 +1,9 @@
 import React, { FC } from 'react';
 import cn from 'classnames';
-import { Typography } from '@alfalab/core-components/typography';
+import { Text } from '@alfalab/core-components/typography';
 import { ArrowRightCurvedMIcon } from '@alfalab/icons-glyph/ArrowRightCurvedMIcon';
+
+import styles from './option-content.module.css';
 
 type Props = {
     text: string;
@@ -10,17 +12,13 @@ type Props = {
 
 export const OptionContentDeprecated: FC<Props> = ({ text, replace }) => (
     <div
-        className={cn('option-content', {
-            'option-no-replace': !replace,
+        className={cn(styles.content, {
+            [styles['no-replace']]: !replace,
         })}
     >
-        <Typography.Text
-            view={replace ? 'component-primary' : 'primary-small'}
-            color={replace ? 'primary' : 'tertiary'}
-        >
+        <Text view={replace ? 'component-primary' : 'primary-small'} color={replace ? 'primary' : 'tertiary'}>
             {text}
-        </Typography.Text>
-
-        {replace && <ArrowRightCurvedMIcon color="var(--color-light-graphic-tertiary)" />}
+        </Text>
+        {replace && <ArrowRightCurvedMIcon className={cn(styles.icon, styles.tertiary)} />}
     </div>
 );

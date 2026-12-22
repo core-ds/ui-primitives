@@ -11,5 +11,5 @@ export default defineConfig({
     sortPackageJson: {
         sortScripts: true,
     },
-    ignorePatterns: ['/colors.json', '/animations', '/icons', '/styles'],
+    ignorePatterns: ['/colors.json', '/animations', '/icons', '/lottie', '/styles'],
 });

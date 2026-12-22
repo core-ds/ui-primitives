@@ -9,4 +9,6 @@ export type MetaInfo = {
     url?: string;
 };
 
-export type MetaOptions = Exclude<keyof MetaInfo, 'description' | 'basename'>;
+type StrictExclude<T, U extends T> = Exclude<T, U>;
+
+export type MetaOptions = StrictExclude<keyof MetaInfo, 'description'>;
