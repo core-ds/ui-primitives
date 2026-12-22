@@ -9,6 +9,7 @@ import { getLottieOptionsList } from '../option-list/OptionList';
 import styles from './index.module.css';
 import defaultStyles from './default.module.css';
 import invertedStyles from './inverted.module.css';
+import { DEPRECATED_LOTTIE } from '../../shared/helpers';
 
 const colorsStyles = {
     default: defaultStyles,
@@ -60,6 +61,7 @@ export const LottieCard: FC<{ item: LottieItem } & Pick<CardProps, 'onSelect'>> 
                     {play ? <PauseIcon /> : <PlayIcon />}
                 </button>
             }
+            deprecated={DEPRECATED_LOTTIE.hasOwnProperty(item.middle)}
         >
             {(contentClassName) => (
                 <Lottie
