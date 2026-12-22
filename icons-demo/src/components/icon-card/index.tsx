@@ -8,7 +8,6 @@ import { ALL_DEPRECATED_ICONS } from '../../shared/helpers';
 import { Card } from '../card';
 import { getOptionsList } from '../option-list/OptionList';
 
-import styles from './index.module.css';
 import defaultStyles from './default.module.css';
 import invertedStyles from './inverted.module.css';
 
