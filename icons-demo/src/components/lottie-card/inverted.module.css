@@ -1,0 +1,5 @@
+@import '../../vars.css';
+
+.play-pause-btn {
+    color: var(--color-light-text-primary-inverted);
+}

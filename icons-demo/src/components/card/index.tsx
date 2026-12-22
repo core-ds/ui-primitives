@@ -22,6 +22,7 @@ export interface CardProps
     deprecated?: boolean;
     colors?: 'default' | 'inverted';
     onSelect?: (key: string, calue: string) => void;
+    addon?: ReactNode;
 }
 
 export const Card: FC<CardProps> = ({
@@ -31,6 +32,7 @@ export const Card: FC<CardProps> = ({
     colors = 'default',
     options,
     onSelect,
+    addon,
     ...domProps
 }) => {
     const popoverRef = useRef<HTMLDivElement>(null);
@@ -55,16 +57,19 @@ export const Card: FC<CardProps> = ({
                 className={cn(styles.card, colorStyles.card)}
                 onClick={openPopover}
             >
-                {deprecated && (
-                    <Text
-                        tag="div"
-                        view="primary-small"
-                        color={`tertiary${colors === 'inverted' ? '-inverted' : ''}`}
-                        className={cn(styles.deprecated, colorStyles.deprecated)}
-                    >
-                        deprecated
-                    </Text>
-                )}
+                <div className={styles.addon}>
+                    {deprecated && (
+                        <Text
+                            tag="div"
+                            view="primary-small"
+                            color={`tertiary${colors === 'inverted' ? '-inverted' : ''}`}
+                            className={cn(styles.deprecated, colorStyles.deprecated)}
+                        >
+                            deprecated
+                        </Text>
+                    )}
+                    {addon}
+                </div>
                 {children?.(styles.content)}
                 <Text
                     view="primary-small"

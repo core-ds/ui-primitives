@@ -12,8 +12,16 @@
     cursor: pointer;
 }
 
-.deprecated {
+.addon {
     align-self: end;
+    display: flex;
+
+    && > * + * {
+        margin-left: var(--gap-8);
+    }
+}
+
+.deprecated {
     padding: var(--gap-2) var(--gap-6);
     border-radius: var(--border-radius-6);
 }
