@@ -1,5 +1,11 @@
 # ui-primitives
 
+## 36.29.0
+
+### Minor Changes
+
+- [#1262](https://github.com/core-ds/ui-primitives/pull/1262) [`a321b9c`](https://github.com/core-ds/ui-primitives/commit/a321b9cfa4620092ce5472fe18e033022b5b4159) Thanks [@hextion](https://github.com/hextion)! - Добавлен `lottie`
+
 ## 36.28.0
 
 ### Minor Changes
