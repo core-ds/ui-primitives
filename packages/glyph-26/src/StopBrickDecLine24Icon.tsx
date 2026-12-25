@@ -15,7 +15,7 @@ export const StopBrickDecLine24Icon = forwardRef<SVGSVGElement, SVGProps<SVGSVGE
         viewBox="0 0 24 24"
         {...props}
     >
-        <path d="M18 9v6H6V9h12z" />
+        <path d="M18 9.5v5H6v-5h12z" />
     </svg>
 ));
 
