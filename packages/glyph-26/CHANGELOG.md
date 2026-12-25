@@ -1,5 +1,11 @@
 # @alfalab/icons-glyph-26
 
+## 1.43.1
+
+### Patch Changes
+
+- [#1287](https://github.com/core-ds/ui-primitives/pull/1287) [`21a9106`](https://github.com/core-ds/ui-primitives/commit/21a91061bd97acc2e8d8fbf1a8a0595fbaebf170) Thanks [@Oladii](https://github.com/Oladii)! -
+
 ## 1.43.0
 
 ### Minor Changes
