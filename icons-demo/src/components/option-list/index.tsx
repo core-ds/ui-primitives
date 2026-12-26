@@ -1,6 +1,6 @@
 import { FC } from 'react';
-import { BaseOption, OptionsList } from '@alfalab/core-components/select/shared';
-import { noop } from '@alfalab/core-components/shared';
+import { BaseOption, OptionsList } from '@alfalab/core-components/select/moderncssm/shared';
+import { noop } from '@alfalab/core-components/shared/moderncssm';
 
 import { getOptionsList } from './OptionList';
 import { IconCardData } from '../../types';

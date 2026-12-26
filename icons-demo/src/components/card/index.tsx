@@ -1,10 +1,10 @@
 import { ReactNode, useRef, useState, FC, ComponentProps } from 'react';
-import { Text } from '@alfalab/core-components/typography';
-import { BaseOption, OptionsList, OptionsListProps } from '@alfalab/core-components/select/shared';
+import { Text } from '@alfalab/core-components/typography/moderncssm';
+import { BaseOption, OptionsList, OptionsListProps } from '@alfalab/core-components/select/moderncssm/shared';
 import cn from 'classnames';
-import { Popover } from '@alfalab/core-components/popover';
+import { Popover } from '@alfalab/core-components/popover/moderncssm';
 import { useClickOutside } from '@alfalab/hooks';
-import { noop } from '@alfalab/core-components/shared';
+import { noop } from '@alfalab/core-components/shared/moderncssm';
 
 import styles from './index.module.css';
 import defaultStyles from './default.module.css';

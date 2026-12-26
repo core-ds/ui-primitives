@@ -3,8 +3,8 @@ import cn from 'classnames';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import copy from 'copy-to-clipboard';
 
-import { SelectDesktopProps } from '@alfalab/core-components/select/desktop';
-import { Toast } from '@alfalab/core-components/toast';
+import { SelectDesktopProps } from '@alfalab/core-components/select/moderncssm/desktop';
+import { ToastDesktop } from '@alfalab/core-components/toast/moderncssm/desktop';
 
 import { Asset, CodeType, DeprecatedType, PackName } from '../types';
 import { BackToTopButton } from './scroll-top-button/BackToTopButton';
@@ -143,7 +143,7 @@ const Demo: FC = () => {
                 </div>
             </div>
 
-            <Toast
+            <ToastDesktop
                 title={toastParams.text}
                 open={toastParams.open}
                 onClose={() => setToastParams((prev) => ({ ...prev, open: false }))}

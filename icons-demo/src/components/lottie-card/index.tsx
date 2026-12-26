@@ -1,11 +1,11 @@
 import { MouseEventHandler, useState } from 'react';
-import { Lottie } from '@alfalab/core-components/lottie';
+import { Lottie } from '@alfalab/core-components/lottie/moderncssm';
 import { FC } from 'react';
 import { LottieItem } from '../../types';
 import { Card, CardProps } from '../card';
 import { getLottieOptionsList } from '../option-list/OptionList';
 import { DEPRECATED_LOTTIE } from '../../shared/helpers';
-import { IconButtonDesktop } from '@alfalab/core-components/icon-button/desktop';
+import { IconButtonDesktop } from '@alfalab/core-components/icon-button/moderncssm/desktop';
 
 const PauseIcon = () => (
     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">

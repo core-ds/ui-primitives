@@ -1,5 +1,5 @@
 import { FC } from 'react';
-import { Typography } from '@alfalab/core-components/typography';
+import { Text } from '@alfalab/core-components/typography/moderncssm';
 import { CopyLineMIcon } from '@alfalab/icons-glyph/CopyLineMIcon';
 
 import styles from './option-content.module.css';
@@ -10,9 +10,9 @@ type Props = {
 
 export const OptionContentCopy: FC<Props> = ({ text }) => (
     <div className={styles.content}>
-        <Typography.Text view="component-primary" color="primary">
+        <Text view="component-primary" color="primary">
             {text}
-        </Typography.Text>
+        </Text>
 
         <CopyLineMIcon className={styles.icon} />
     </div>

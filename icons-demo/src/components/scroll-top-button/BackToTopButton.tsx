@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import cn from 'classnames';
-import { ButtonDesktop } from '@alfalab/core-components/button/desktop';
+import { ButtonDesktop } from '@alfalab/core-components/button/moderncssm/desktop';
 import { ArrowUpMIcon } from '@alfalab/icons-glyph/ArrowUpMIcon';
 
 import style from './index.module.css';
