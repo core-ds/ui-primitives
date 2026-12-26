@@ -1,6 +1,6 @@
-import { Asset, PackName, Intersect } from '../../types';
+import { Asset, PackName, Intersect, IconComponentType } from '../../types';
 
-export const importAllIcons = (icons: Record<string, unknown>, Module: Record<string, unknown>) => {
+export const importAllIcons = (icons: Record<string, IconComponentType>, Module: Record<string, IconComponentType>) => {
     Object.entries(icons).forEach(([key, icon]) => {
         const segments = key.split('/');
         const moduleName = segments.pop()!.replace(/\.js$/, '').replace(/^\.\//, '');

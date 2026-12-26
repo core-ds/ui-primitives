@@ -1,6 +1,4 @@
-import { FC, SVGProps } from 'react';
-
-import { Asset, IconCardData, PackName, LottieItem, Intersect, AnyIcon } from '../types';
+import { Asset, IconCardData, PackName, LottieItem, Intersect, AnyIcon, IconComponentType } from '../types';
 import { MetaInfo } from '../shared/config/types';
 import { getKeys } from '../shared/utils';
 import { ICON_META_FILES, ICONS } from '../shared/config';
@@ -12,7 +10,7 @@ import { ALL_DEPRECATED_ICONS } from '../shared/helpers';
 type IconGridItem = {
     middle: MetaInfo['middle'];
     packageName: PackName;
-    Icon: FC<SVGProps<SVGSVGElement>>;
+    Icon: IconComponentType;
     dropDownData: IconCardData;
     key: string;
 };
