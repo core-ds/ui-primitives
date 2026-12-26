@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import cn from 'classnames';
-import { IconButton } from '@alfalab/core-components/icon-button';
+import { ButtonDesktop } from '@alfalab/core-components/button/desktop';
 import { ArrowUpMIcon } from '@alfalab/icons-glyph/ArrowUpMIcon';
 
 import style from './index.module.css';
@@ -29,12 +29,12 @@ export const BackToTopButton: React.FC<BackToTopProps> = ({ onClick, visible }) 
     }, [visible]);
 
     return show ? (
-        <IconButton
-            icon={ArrowUpMIcon}
-            className={cn(style.button, {
-                [style.appear]: transitionClass,
-            })}
-            colors="inverted"
+        <ButtonDesktop
+            leftAddons={<ArrowUpMIcon />}
+            className={cn(style.button, { [style.appear]: transitionClass })}
+            size={48}
+            view="primary"
+            shape="rounded"
             onClick={onClick}
         />
     ) : null;

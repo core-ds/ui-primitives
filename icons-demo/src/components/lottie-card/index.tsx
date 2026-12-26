@@ -1,4 +1,4 @@
-import React, { MouseEventHandler, useState } from 'react';
+import { MouseEventHandler, useState } from 'react';
 import { Lottie } from '@alfalab/core-components/lottie';
 import { FC } from 'react';
 import { LottieItem } from '../../types';

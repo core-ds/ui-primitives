@@ -1,4 +1,4 @@
-import React, { ReactNode, useRef, useState, FC, ComponentProps } from 'react';
+import { ReactNode, useRef, useState, FC, ComponentProps } from 'react';
 import { Text } from '@alfalab/core-components/typography';
 import { BaseOption, OptionsList, OptionsListProps } from '@alfalab/core-components/select/shared';
 import cn from 'classnames';

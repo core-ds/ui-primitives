@@ -1,11 +1,14 @@
 import { Asset, PackName, Intersect } from '../../types';
 
-export const importAllIcons = (requireContext: any, Module: any) =>
-    requireContext.keys().forEach((key: string) => {
-        const moduleName = key.replace(/\.js$/, '').replace(/^\.\//, '');
+export const importAllIcons = (icons: Record<string, unknown>, Module: Record<string, unknown>) => {
+    debugger;
+    Object.entries(icons).forEach(([key, icon]) => {
+        const segments = key.split('/');
+        const moduleName = segments.pop()!.replace(/\.js$/, '').replace(/^\.\//, '');
 
-        Module[moduleName] = requireContext(key)[moduleName];
+        Module[moduleName] = icon;
     });
+};
 
 export const getKeys = Object.keys as <T extends object>(obj: T) => Array<keyof Intersect<T>>;
 
