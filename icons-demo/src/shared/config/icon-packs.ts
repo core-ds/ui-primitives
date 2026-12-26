@@ -15,19 +15,58 @@ const IconsLogo: AnyIcon = {};
 const IconsLogoAm: AnyIcon = {};
 const IconsLogoCorp: AnyIcon = {};
 
-importAllIcons(require.context('@alfalab/icons-glyph', false, /Icon\.js$/), IconsGlyph);
-importAllIcons(require.context('@alfalab/icons-glyph-26', false, /Icon\.js$/), IconsGlyph26);
-importAllIcons(require.context('@alfalab/icons-rocky', false, /Icon\.js$/), IconsRocky);
-importAllIcons(require.context('@alfalab/icons-ios', false, /Icon\.js$/), IconsIos);
-importAllIcons(require.context('@alfalab/icons-android', false, /Icon\.js$/), IconsAndroid);
-importAllIcons(require.context('@alfalab/icons-corp', false, /Icon\.js$/), IconsCorp);
-importAllIcons(require.context('@alfalab/icons-logotype', false, /Icon\.js$/), IconsLogotype);
-importAllIcons(require.context('@alfalab/icons-flag', false, /Icon\.js$/), IconsFlag);
-importAllIcons(require.context('@alfalab/icons-invest', false, /Icon\.js$/), IconsInvest);
-importAllIcons(require.context('@alfalab/icons-site', false, /Icon\.js$/), IconsSite);
-importAllIcons(require.context('@alfalab/icons-logo', false, /Icon\.js$/), IconsLogo);
-importAllIcons(require.context('@alfalab/icons-logo-am', false, /Icon\.js$/), IconsLogoAm);
-importAllIcons(require.context('@alfalab/icons-logo-corp', false, /Icon\.js$/), IconsLogoCorp);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-glyph/*.js', { eager: true, import: 'default' }),
+    IconsGlyph
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-glyph-26/*.js', { eager: true, import: 'default' }),
+    IconsGlyph26
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-rocky/*.js', { eager: true, import: 'default' }),
+    IconsRocky
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-ios/*.js', { eager: true, import: 'default' }),
+    IconsIos
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-android/*.js', { eager: true, import: 'default' }),
+    IconsAndroid
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-corp/*.js', { eager: true, import: 'default' }),
+    IconsCorp
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-logotype/*.js', { eager: true, import: 'default' }),
+    IconsLogotype
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-flag/*.js', { eager: true, import: 'default' }),
+    IconsFlag
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-invest/*.js', { eager: true, import: 'default' }),
+    IconsInvest
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-site/*.js', { eager: true, import: 'default' }),
+    IconsSite
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-logo/*.js', { eager: true, import: 'default' }),
+    IconsLogo
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-logo-am/*.js', { eager: true, import: 'default' }),
+    IconsLogoAm
+);
+importAllIcons(
+    import.meta.glob('../../../node_modules/@alfalab/icons-logo-corp/*.js', { eager: true, import: 'default' }),
+    IconsLogoCorp
+);
 
 export const ICONS = {
     [PackName.GLYPH]: IconsGlyph,

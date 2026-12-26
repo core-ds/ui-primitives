@@ -1,4 +1,4 @@
-import React, { FC } from 'react';
+import { FC } from 'react';
 import { Typography } from '@alfalab/core-components/typography';
 import { CopyLineMIcon } from '@alfalab/icons-glyph/CopyLineMIcon';
 

@@ -1,4 +1,3 @@
-@import '@alfalab/core-components/vars/mixins.css';
 @import '../vars.css';
 
 @font-face {
@@ -18,17 +17,6 @@
     src: url('https://alfabank.servicecdn.ru/media/fonts/alfa-interface-sans_bold.woff2') format('woff2');
     font-weight: 700;
     font-style: normal;
-}
-
-:root {
-    --side-gap: 20px;
-    --row-padding-bottom: var(--gap-s);
-    --icon-wrapper-padding: var(--gap-s);
-    --option-content-padding: var(--gap-s);
-    --package-name-padding-top: var(--gap-2xl);
-    --package-name-padding-bottom: var(--gap-m);
-    --list-padding: 0 0 var(--gap-2xl);
-    --header-height: 248px;
 }
 
 .root {

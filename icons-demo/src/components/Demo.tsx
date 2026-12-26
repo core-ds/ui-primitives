@@ -1,4 +1,4 @@
-import React, { FC, useCallback, useMemo, useRef, useState } from 'react';
+import { FC, useCallback, useMemo, useRef, useState } from 'react';
 import cn from 'classnames';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import copy from 'copy-to-clipboard';
@@ -9,7 +9,6 @@ import { Toast } from '@alfalab/core-components/toast';
 import { Asset, CodeType, DeprecatedType, PackName } from '../types';
 import { BackToTopButton } from './scroll-top-button/BackToTopButton';
 
-import './Demo.css';
 import { COLUMNS_AMOUNT } from '../const/columns';
 import { IconCard } from './icon-card';
 import { buildGrid } from './build-grid';
@@ -17,6 +16,8 @@ import { PackageName } from './package-name';
 import { EmptyResult } from './empty-result';
 import { Header } from './header';
 import { LottieCard } from './lottie-card';
+
+import styles from './demo.module.css';
 
 const estimateDesktopSize = () => 192;
 
@@ -81,8 +82,8 @@ const Demo: FC = () => {
     const items = virtualizer.getVirtualItems();
 
     return (
-        <div className="root">
-            <div ref={scrollerRef} className="list-scroller">
+        <div className={styles.root}>
+            <div ref={scrollerRef} className={styles['list-scroller']}>
                 <Header
                     value={value}
                     asset={asset}
@@ -92,8 +93,11 @@ const Demo: FC = () => {
                     onPackageChange={handlePackageChange}
                 />
 
-                <div className="list-scroller-inner" style={{ height: virtualizer.getTotalSize() }}>
-                    <div className="icons-list" style={{ transform: `translateY(${items[0]?.start ?? 0}px)` }}>
+                <div className={styles['list-scroller-inner']} style={{ height: virtualizer.getTotalSize() }}>
+                    <div
+                        className={styles['icons-list']}
+                        style={{ transform: `translateY(${items[0]?.start ?? 0}px)` }}
+                    >
                         {items.map((virtualRow) => {
                             const row = grid[virtualRow.index];
                             const isTitleRow = row.type === 'title';
@@ -105,9 +109,9 @@ const Demo: FC = () => {
                                 <div
                                     key={row.key}
                                     className={cn({
-                                        ['list-package-name']: isTitleRow,
-                                        ['list-row']: isIconsRow || isLottieRow,
-                                        [`list-row-${COLUMNS_AMOUNT}`]: isIconsRow || isLottieRow,
+                                        [styles['list-package-name']]: isTitleRow,
+                                        [styles['list-row']]: isIconsRow || isLottieRow,
+                                        [styles[`list-row-${COLUMNS_AMOUNT}`]]: isIconsRow || isLottieRow,
                                     })}
                                     data-index={virtualRow.index}
                                     ref={virtualizer.measureElement}

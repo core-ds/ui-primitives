@@ -1,4 +1,4 @@
-import React, { FC } from 'react';
+import { FC } from 'react';
 import { BaseOption, OptionsList } from '@alfalab/core-components/select/shared';
 import { noop } from '@alfalab/core-components/shared';
 

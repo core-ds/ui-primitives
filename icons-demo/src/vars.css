@@ -6,4 +6,12 @@
     --asset-select-width: 200px;
     --asset-select-margin: 0;
     --bundle-padding-bottom: var(--gap-xs);
+    --side-gap: 20px;
+    --row-padding-bottom: var(--gap-s);
+    --icon-wrapper-padding: var(--gap-s);
+    --option-content-padding: var(--gap-s);
+    --package-name-padding-top: var(--gap-2xl);
+    --package-name-padding-bottom: var(--gap-m);
+    --list-padding: 0 0 var(--gap-2xl);
+    --header-height: 248px;
 }
