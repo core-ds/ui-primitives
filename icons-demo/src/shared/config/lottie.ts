@@ -2,10 +2,9 @@ import { LottieItem, PackName } from '../../types';
 
 export const lottie = (() => {
     const store: Record<string, Record<string, LottieItem>> = {};
-    const context = require.context('../../../../lottie', true, /^\.\/[^/]+\/.+\.json$/);
+    const modules = import.meta.glob('../../../../lottie/*/*.json', { eager: true, import: 'default' });
 
-    context.keys().forEach((key) => {
-        const data = context(key);
+    Object.entries(modules).forEach(([key, data]) => {
         const segments = key.split('/');
         const middle = segments.pop()!.replace(/\.json$/, '');
         const packageName = segments.pop()! as PackName;

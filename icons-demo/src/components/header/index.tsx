@@ -1,4 +1,4 @@
-import React, { FC, memo } from 'react';
+import { FC, memo } from 'react';
 
 import { TitleDesktop } from '@alfalab/core-components/typography';
 import { Input } from '@alfalab/core-components/input';
