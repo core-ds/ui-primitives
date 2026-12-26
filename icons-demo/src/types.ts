@@ -1,4 +1,4 @@
-import React, { ComponentProps, ComponentType, SVGProps } from 'react';
+import { ComponentProps, ComponentType } from 'react';
 
 import { MetaInfo } from './shared/config/types';
 
