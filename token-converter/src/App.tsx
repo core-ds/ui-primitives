@@ -1,9 +1,9 @@
 import { FC, useMemo, useState } from 'react';
-import { TitleDesktop, TitleMobile } from '@alfalab/core-components/typography';
-import { SegmentedControl, Segment } from '@alfalab/core-components/segmented-control';
-import { Input } from '@alfalab/core-components/input';
+import { TitleDesktop, TitleMobile } from '@alfalab/core-components/typography/moderncssm';
+import { SegmentedControl, Segment } from '@alfalab/core-components/segmented-control/moderncssm';
+import { InputDesktop } from '@alfalab/core-components/input/moderncssm/desktop';
 import { convert } from './converter';
-import { useMatchMedia } from '@alfalab/core-components/mq';
+import { useMatchMedia } from '@alfalab/core-components/mq/moderncssm';
 import { Result } from './result';
 
 const BREAKPOINT = 600;
@@ -44,7 +44,7 @@ const App: FC = () => {
                 </SegmentedControl>
             </div>
 
-            <Input
+            <InputDesktop
                 className="style"
                 block
                 size={48}
