@@ -1,9 +1,9 @@
-import { Toast } from '@alfalab/core-components/toast';
+import { ToastDesktop } from '@alfalab/core-components/toast/moderncssm/desktop';
 import { CopyLineMIcon } from '@alfalab/icons-glyph/CopyLineMIcon';
-import { IconButton } from '@alfalab/core-components/icon-button';
+import { IconButtonDesktop } from '@alfalab/core-components/icon-button/moderncssm/desktop';
 
 import './index.css';
-import { Typography } from '@alfalab/core-components/typography';
+import { Text } from '@alfalab/core-components/typography/moderncssm';
 import { useResult } from './hooks/useResult.tsx';
 import { FC } from 'react';
 
@@ -20,20 +20,20 @@ export const Result: FC<Props> = ({ label, value }) => {
             <div className="result">
                 <div>
                     {label && (
-                        <Typography.Text view="primary-small" color="secondary" className="label">
+                        <Text view="primary-small" color="secondary" className="label">
                             {label}
-                        </Typography.Text>
+                        </Text>
                     )}
 
-                    <Typography.Text view="primary-small" className="value">
+                    <Text view="primary-small" className="value">
                         {value}
-                    </Typography.Text>
+                    </Text>
                 </div>
 
-                <IconButton icon={CopyLineMIcon} view="secondary" className="copy" onClick={handleCopy} />
+                <IconButtonDesktop icon={CopyLineMIcon} view="secondary" className="copy" onClick={handleCopy} />
             </div>
 
-            <Toast
+            <ToastDesktop
                 open={copyToastOpen}
                 title="Скопировано"
                 hasCloser={false}

@@ -1,4 +1,3 @@
-import React from 'react';
 import camelCase from 'camelcase';
 import { DeprecatedType, IconCardData, LottieItem } from '../../types';
 import { OptionContentCopy } from './components/option-content-copy';

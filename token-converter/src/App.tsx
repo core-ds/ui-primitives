@@ -1,17 +1,14 @@
 import { FC, useMemo, useState } from 'react';
-import { TitleDesktop, TitleMobile } from '@alfalab/core-components/typography';
-import { SegmentedControl, Segment } from '@alfalab/core-components/segmented-control';
-import { Input } from '@alfalab/core-components/input';
+import { TitleDesktop } from '@alfalab/core-components/typography/moderncssm';
+import { SegmentedControl, Segment } from '@alfalab/core-components/segmented-control/moderncssm';
+import { InputDesktop } from '@alfalab/core-components/input/moderncssm/desktop';
 import { convert } from './converter';
-import { useMatchMedia } from '@alfalab/core-components/mq';
 import { Result } from './result';
-
-const BREAKPOINT = 600;
+import { Platform } from './types';
 
 import './App.css';
 
 const App: FC = () => {
-    const [isDesktop] = useMatchMedia(`(min-width: ${BREAKPOINT}px)`);
     const [platform, setPlatform] = useState<Platform>('web');
     const [style, setStyle] = useState<string>('');
     const { token, error, hint } = useMemo(() => {
@@ -23,13 +20,12 @@ const App: FC = () => {
             return { error: e instanceof Error ? e.message : 'Ошибка' };
         }
     }, [platform, style]);
-    const Title = isDesktop ? TitleDesktop : TitleMobile;
 
     return (
         <div className="wrapper">
-            <Title view="xlarge" tag="h1" className="title">
+            <TitleDesktop view="xlarge" tag="h1" className="title">
                 Конвертер токенов
-            </Title>
+            </TitleDesktop>
 
             <div className="filters">
                 <SegmentedControl
@@ -44,7 +40,7 @@ const App: FC = () => {
                 </SegmentedControl>
             </div>
 
-            <Input
+            <InputDesktop
                 className="style"
                 block
                 size={48}

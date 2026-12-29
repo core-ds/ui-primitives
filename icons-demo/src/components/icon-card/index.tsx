@@ -1,7 +1,7 @@
-import React, { FC, memo } from 'react';
+import { FC, memo } from 'react';
 import cn from 'classnames';
 
-import { IconCardData, PackName, RenderIconParams } from '../../types';
+import { IconCardData, RenderIconParams } from '../../types';
 import { MetaInfo } from '../../shared/config/types';
 import { ALL_DEPRECATED_ICONS } from '../../shared/helpers';
 

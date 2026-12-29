@@ -1,4 +1,4 @@
-import React, { SVGProps } from 'react';
+import { ComponentProps, ComponentType } from 'react';
 
 import { MetaInfo } from './shared/config/types';
 
@@ -31,10 +31,12 @@ export type IconCardData = Omit<MetaInfo, 'description'> & {
 
 export const CodeType: string[] = ['webComponent', 'webImport'] as const;
 
-export type AnyIcon = Record<string, React.FC<SVGProps<SVGSVGElement>>>;
+export type IconComponentType = ComponentType<ComponentProps<'svg'>>;
+
+export type AnyIcon = Record<string, IconComponentType>;
 
 export type RenderIconParams = IconCardData & {
-    Icon: AnyIcon[keyof AnyIcon];
+    Icon: IconComponentType;
 };
 
 export enum DeprecatedType {

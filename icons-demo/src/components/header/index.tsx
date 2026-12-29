@@ -1,10 +1,10 @@
-import React, { FC, memo } from 'react';
+import { FC, memo } from 'react';
 
-import { TitleDesktop } from '@alfalab/core-components/typography';
-import { Input } from '@alfalab/core-components/input';
+import { TitleDesktop } from '@alfalab/core-components/typography/moderncssm';
+import { InputDesktop } from '@alfalab/core-components/input/moderncssm/desktop';
 import { SelectDesktop, SelectDesktopProps } from '@alfalab/core-components/select/desktop';
-import { BaseOption } from '@alfalab/core-components/select/shared';
-import { Tag } from '@alfalab/core-components/tag';
+import { BaseOption } from '@alfalab/core-components/select/moderncssm/shared';
+import { TagDesktop } from '@alfalab/core-components/tag/moderncssm/desktop';
 import { MagnifierMIcon } from '@alfalab/icons-glyph/MagnifierMIcon';
 
 import { ASSET_TO_PACKAGE_NAME } from '../../shared/constants';
@@ -12,7 +12,10 @@ import { getKeys, getPackageNameAsset } from '../../shared/utils';
 import { Asset, PackName } from '../../types';
 
 import styles from './index.module.css';
-import { CheckboxGroupDesktop, CheckboxGroupDesktopProps } from '@alfalab/core-components/checkbox-group/desktop';
+import {
+    CheckboxGroupDesktop,
+    CheckboxGroupDesktopProps,
+} from '@alfalab/core-components/checkbox-group/moderncssm/desktop';
 
 const ASSET_OPTIONS = getKeys(Asset).map((key) => ({
     key: Asset[key],
@@ -39,7 +42,7 @@ export const Header: FC<HeaderProps> = memo((props) => {
             </TitleDesktop>
 
             <div className={styles.searchWrapper}>
-                <Input
+                <InputDesktop
                     value={value}
                     className={styles.searchInput}
                     placeholder="Поиск по названию"
@@ -70,7 +73,7 @@ export const Header: FC<HeaderProps> = memo((props) => {
                     className={styles.bundleGroupWrapper}
                 >
                     {packages.map((assetItem) => (
-                        <Tag
+                        <TagDesktop
                             key={assetItem.value}
                             name={assetItem.value}
                             checked={selectedPackages.includes(assetItem.value)}
@@ -80,7 +83,7 @@ export const Header: FC<HeaderProps> = memo((props) => {
                             size={32}
                         >
                             {assetItem.label}
-                        </Tag>
+                        </TagDesktop>
                     ))}
                 </CheckboxGroupDesktop>
             )}

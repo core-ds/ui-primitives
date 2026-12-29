@@ -1,3 +1,4 @@
+import { Platform, Token, TypographyMeta, TypographyToken } from './types';
 import { colors, typography } from './vars';
 
 const EN_DASH = '\u2013';
